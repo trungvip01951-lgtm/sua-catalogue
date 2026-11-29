@@ -40,6 +40,8 @@ Catalogue riêng đã giao, chờ anh duyệt hoặc trả lời (chi tiết + c
 |---|---|---|---|
 | 16/11 | CDLF thêm dải 65–200 + trang cấu tạo 120/150/200, 3 hãng | claude_cdlf_them_dai_20261116 | ĐÃ NHẬN BẢN CHÍNH (QĐ 187); mã dựng: dung_<hãng>.py + lib.py |
 | 14/11 | 50GDL18-15×9 (REDPUMP) | claude_gdl_redpump_20261114 | 1 — hỏi ảnh, điện áp |
+| 29/11 | REDPUMP WC → bản WCD (QĐ 193), tệp riêng, chờ anh chốt phạm vi | claude_wcd_redpump_20261129 | 1 |
+| 26/11 | AQUARIS WC 6 mã (QĐ 192) — ĐANG LÀM, chờ anh trả lời mã 100WC100-15-5.5; khoá WC_AQUARIS_6MA còn giữ | claude_wc_aquaris_20261126 | chưa có tệp |
 | 23/11 | CM 40-250/11 (REDPUMP), catalogue riêng (QĐ 191) | claude_cm_redpump_20261123 | 1, chờ anh duyệt |
 | 16/11 | WC chuẩn 3 hãng: thêm 200WC350-22-37 vào trang 200WC (QĐ 190) — ĐÃ NHẬN BẢN CHÍNH | claude_wc_them_200wc37_20261116 | 1 |
 | 13/11 | WC 150WC/200WC 37–132 kW, 14 mã (REDPUMP) | claude_wc_redpump_20261113 | 3, tiếng Anh + tiếng Việt |
