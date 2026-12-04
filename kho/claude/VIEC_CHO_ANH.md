@@ -58,6 +58,7 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D14 | CDLF 3 hãng thêm dải 65–200 — ĐÃ XONG 16/11/2026 (QĐ 187: đã nhận bản chính, đã ghi DU_LIEU) | claude_cdlf_them_dai_20261116 | — |
 | D15 | REDPUMP - Bơm trục ngang CM 40-250-11 1.pdf (23/11, QĐ 191) | claude_cm_redpump_20261123 | duyệt hoặc báo lỗi; mức giữa 66.7 / 65.4 / 62.3 / 56.3 m là số suy ra |
 | D16 | AQUARIS - Bơm định lượng TM05050G 1.pdf (30/11, QĐ 194) | claude_tm_aquaris_20261130 | duyệt hoặc báo lỗi; (a) ảnh riêng TM05050G nếu có; (b) SPM, màng, cỡ nối nếu có |
+| D17 | AQUARIS - Bơm cắt rác WC 200WC600-15-45 và 200WC600-20-55 1.pdf (04/12, QĐ 195) | claude_wc200_aquaris_20261204 | duyệt; H tại 1100 m³/h = 5 m (hay 6 / 7 m theo nấc QĐ 19) |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 
