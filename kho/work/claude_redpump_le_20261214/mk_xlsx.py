@@ -8,7 +8,7 @@ assert m == {0: 57, 18: 53.6, 24: 51.5, 27: 50, 36: 45, 42: 41, 48: 36.5}, m
 d30 = 57 - (m[27] + (m[36] - m[27]) * 3 / 9)                # độ sụt bản chuẩn tại 30 m³/h = 8.667
 nCM = math.log((57 - m[42]) / d30) / math.log(42 / 30)        # dáng đường bản chuẩn: sụt(Q) ∝ Q^n
 M = [  # tệp, model, kW, HP, Hmax, Qmax, Hend, (Qd, Hd), lưới Q, 1 pha?, công thức
- ('CM', 'CM 40-200/7.5', 7.5, 10, 60, 42, None, (30, 55), list(range(0, 43, 6)), False),
+ ('CM', 'CM 40-200/7.5', 7.5, 10, 60, 42, None, (30, 55), list(range(6, 43, 6)), False),  # anh 14/12: trục ngang đường bắt đầu từ 6 m³/h
  ('SFM', 'SFM6-22-0.75F', 0.75, 1, 25, 12, 0, (10, 10), list(range(0, 13, 2)), True),
  ('SSM', 'SSM-250F', 0.25, 0.33, 7, 6, 0, (2, 5), list(range(0, 7)), True),
  ('PR', 'PR2506', 0.1, 0.13, 2.5, 2.5, 0, (1.2, 1.5), [0, 0.5, 1, 1.2, 1.5, 2, 2.5], True)]

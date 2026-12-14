@@ -12,7 +12,7 @@ W_, H_ = 842, 595; COL = 238; CX0, CX1 = COL + 26, W_ - 34
 
 SSMAT = [('Motor casing', 'Cast iron G20'), ('Mechanical seal', 'Graphite-Ceramic'), ('Shaft', 'AISI 304 SS-ASTM 5140'), ('Seal oil', 'Food-grade oil')]
 SSAPP = ['Sewage treatment plants', 'Industrial drainage', 'Agricultural irrigation']
-SSDES = ['Open impeller, built-in float switch', 'Rewindable motor', 'Suitable for water containing fibres', 'Curve tolerance according to ISO 9906']
+SSDES = ['Open impeller', 'Rewindable motor', 'Suitable for water containing fibres', 'Curve tolerance according to ISO 9906']
 C = {'CM': dict(ser='CM SERIES  ·  CENTRIFUGAL PUMP', title='CLOSE-COUPLED CENTRIFUGAL PUMP', foot='CM SERIES', anh=R + '/KHO_ANH/Bom_truc_ngang_CM/b5925cb132f7.jpeg', aw=196,
             desc='Single-stage end-suction centrifugal pump, close-coupled to a three-phase motor.', sup='3~ 380–415 V 50 Hz', spd='n ≈ 2900 /min',
             extra=[('Suction / discharge', 'DN65 / DN40'), ('Speed', 'n ≈ 2900 /min (2 poles)'), ('Power supply', '3~ 380–415 V 50 Hz'), ('Motor', 'Class F  ·  IP 55  ·  S1')],
@@ -22,20 +22,20 @@ C = {'CM': dict(ser='CM SERIES  ·  CENTRIFUGAL PUMP', title='CLOSE-COUPLED CENT
             des=['Single-stage, end-suction, close-coupled design', 'Axial suction DN65, radial discharge DN40', 'Two-pole motor, n ≈ 2900 /min'], qmax_h0=False),
      'SFM': dict(ser='SUBMERSIBLE SEWAGE PUMP', title='SUBMERSIBLE SEWAGE PUMP', foot='SUBMERSIBLE SEWAGE PUMP', anh=R + '/KHO_ANH/Bom_chim_nuoc_thai_SS/330209ae11be.jpeg', aw=76,
             desc='Single-phase submersible sewage pump with float switch for automatic operation.', sup='1~ 220–240 V 50 Hz', spd='n ≈ 2850 /min',
-            extra=[('Speed', 'n ≈ 2850 /min'), ('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Included'), ('Liquid temp.', 'max +50 °C')],
+            extra=[('Speed', 'n ≈ 2850 /min'), ('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in'), ('Liquid temp.', 'max +50 °C')],
             code=None, mat=SSMAT, app=SSAPP, des=SSDES, qmax_h0=True),
      'PR': dict(ser='SUBMERSIBLE PUMP', title='SUBMERSIBLE PUMP', foot='SUBMERSIBLE PUMP', anh=W + '/anh_PR2506.jpg', aw=150,
             desc='Compact single-phase submersible pump with float switch for automatic operation.', sup='1~ 220–240 V 50 Hz', spd=None,
-            extra=[('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Included')],
+            extra=[('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in')],
             code=None, mat=None, app=['Draining tanks, pits and basements', 'Emptying ponds and flooded areas', 'Garden and household water transfer'],
-            des=['Built-in float switch for automatic on/off', 'Stepped hose connector on the discharge', 'Light and compact body'], qmax_h0=True)}
+            des=['Float switch with low-water cut-off', 'Stepped hose connector on the discharge', 'Light and compact body'], qmax_h0=True)}
 C['SSM'] = dict(C['SFM'], code=[('SS', 'Submersible sewage pump series'), ('M', 'Single-phase motor'), ('250', 'Rated power (W)'), ('F', 'With float switch')])
 K = C[T]
 wb = openpyxl.load_workbook(f'{W}/{T}.xlsx', data_only=True)
 md = [r for r in wb['MODEL'].iter_rows(min_row=2, values_only=True)][0]
 QH = {r[2]: r[3] for r in wb['QH'].iter_rows(min_row=2, values_only=True)}
 MOD = md[1] or md[2]; QD, HD = map(float, re.search(r'điểm làm việc ([\d.]+) m³/h – ([\d.]+) m', md[11]).groups())
-Q1 = max(QH); H0, H1 = QH[0], QH[Q1]; assert QH[QD] == HD
+Q1 = max(QH); Q0 = min(QH); H0 = float(re.search(r'H max ([\d.]+) m', md[11]).group(1)); H1 = QH[Q1]; assert QH[QD] == HD
 kw = f'{md[3]:g} kW' if md[3] >= 1 else f'{md[3]*1000:g} W'
 fs = lambda v: f'{v:g}'.replace('.', '.')
 doc = pymupdf.open(); p = doc.new_page(width=W_, height=H_)
@@ -62,13 +62,24 @@ y = 124
 for l in wrap(K['desc'], 9.5, COL - 56): txt(28, y, l, 9.5, False, LIGHT); y += 13
 y += 18; y = head(28, y, 'MAIN DATA', COL - 56, WHITE) + 2
 rows = [('Power P2', f'{kw} / {md[4]:g} HP'), ('Duty point', f'{QD:g} m³/h – {HD:g} m')]
-rows += [('Max. head', f'{H0:g} m'), ('Max. flow', f'{Q1:g} m³/h (H = 0)')] if K['qmax_h0'] else [('Flow range', f'0 – {Q1:g} m³/h'), ('Head range', f'{H0:g} – {H1:g} m')]
+rows += [('Max. head', f'{H0:g} m'), ('Max. flow', f'{Q1:g} m³/h (H = 0)')] if K['qmax_h0'] else [('Shut-off head', f'{H0:g} m (Q = 0)'), ('Flow range', f'{Q0:g} – {Q1:g} m³/h'), ('Head range', f'{QH[Q0]:g} – {H1:g} m')]
 for a, b in rows + K['extra']:
     txt(28, y, a, 8, True, LIGHT); txt(116, y, b, 9, True, WHITE); y += 16
 if K['code']:
     y += 16; y = head(28, y, 'MODEL CODE', COL - 56, WHITE) + 4
     for c, d in K['code']:
         txt(28, y, c, 11, True, PINK); txt(68, y, d, 9, False, WHITE); y += 15
+if T != 'CM':   # anh 14/12: ghi rõ phao báo cạn + rơ le nhiệt
+    y = max(y + 22, 418); bx0 = y - 16
+    yy = y + 4; tl = []
+    for t1, t2 in [('Float switch', 'stops the pump automatically at low water level, protecting it against dry running.'), ('Thermal overload protector', 'built into the motor, switches the pump off in case of overheating or overload.')]:
+        tl.append((yy, t1)); yy += 13
+        for l in wrap(t2, 9, COL - 60): tl.append((yy, l)); yy += 12
+        yy += 5
+    p.draw_rect(pymupdf.Rect(20, bx0, COL - 24, yy), color=PINK, fill=DARK, width=1)
+    txt(30, y, 'PUMP PROTECTION', 10, True, PINK)
+    for i, (yl, l) in enumerate(tl): txt(30, yl + 10, l, 9 if l in ('Float switch', 'Thermal overload protector') else 9, l in ('Float switch', 'Thermal overload protector'), WHITE if l in ('Float switch', 'Thermal overload protector') else LIGHT)
+    y = yy
 assert y < 560, y
 
 # ---- phải
@@ -101,7 +112,7 @@ p.draw_rect(bx, color=DARK, fill=WHITE, width=0.5); txt(bx.x0 + 4, bx.y1 - 3, la
 y = head(CX0, 372, 'PERFORMANCE DATA', CX1 - CX0)
 tb = pymupdf.open(f'{W}/qh/{T}_bang.pdf'); tr = tb[0].rect
 p.show_pdf_page(pymupdf.Rect(CX0, y - 6, CX0 + tr.width, y - 6 + tr.height), tb, 0); y += tr.height + 8
-for l in wrap('Maximum head, duty point and maximum flow as specified; other head values are read on the performance curve.', 9, CX1 - CX0):
+for l in wrap((f'Curve shown from {Q0:g} m³/h; shut-off head {H0:g} m at Q = 0. ' if Q0 > 0 else 'Maximum head, ') + ('duty point' if Q0 == 0 else 'Duty point') + ' and maximum flow as specified; other head values are read on the performance curve.', 9, CX1 - CX0):
     txt(CX0, y, l, 9, False, GREY); y += 12
 y += 14; xa, wa = CX0, 250; ya = head(xa, y, 'APPLICATIONS', wa)
 for s in K['app']:

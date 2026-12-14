@@ -12,3 +12,8 @@ Dựng: `python mk_xlsx.py <kho>` → CM/SFM/SSM/PR.xlsx; `tools/ve_duong_cong.p
 - Ảnh: CM b5925cb132f7 (349 ppi); SFM, SSM KHO_ANH/Bom_chim_nuoc_thai_SS/330209ae11be (ảnh SSM có phao, 301 ppi, đặt nhỏ 76 pt để đủ 300 ppi); PR anh_PR2506.jpg từ ảnh anh gửi 14/12 (602 ppi).
 - Kiểm độc lập (AI khác, 14/12): 4 tệp ĐẠT số, đường, chữ, mâu thuẫn.
 - Kiểm: ve_duong_cong ĐẠT 8/8 tệp; kiem_catalogue ĐẠT 8/8 (bỏ qua 2) cả 4 tệp (PR lần 1 CHƯA ĐẠT 2 điểm uốn do làm tròn 0.1 m → làm tròn 0.01 m).
+
+## Bản 2 (14/12/2026, QĐ 197)
+- PR2506, SFM6-22-0.75F, SSM-250F: thêm khung PUMP PROTECTION ở cột tối (phao báo cạn – chống chạy khô; rơ le nhiệt trong động cơ – ngắt khi quá nhiệt/quá tải) + 2 dòng MAIN DATA. Số không đổi.
+- CM 40-200/7.5: đường và bảng bắt đầu Q 6 m³/h (59.7 m … 42 m³/h 50.8 m); MAIN DATA "Shut-off head 60 m (Q = 0)", Flow range 6 – 42, Head range 59.7 – 50.8.
+- Kiểm: kiem_catalogue ĐẠT 8/8 (bỏ qua 2) cả 4 tệp; xem trang CM và SSM (claude/_xem/xem_3.png). Lần đầu khung bảo vệ chữ 8.5 pt + tương phản 4.04 → sửa 9 pt, nền DARK.
