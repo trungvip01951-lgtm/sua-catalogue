@@ -10,4 +10,5 @@ Dựng: `python mk_xlsx.py <kho>` → CM/SFM/SSM/PR.xlsx; `tools/ve_duong_cong.p
 
 - SUY RA khác: CM DN65/DN40, 2900 /min, vật liệu theo DU_LIEU/CM.xlsx + bản chính CM REDPUMP; SFM/SSM: 2850 /min, vật liệu, +50 °C, ứng dụng theo bản chính SS REDPUMP (anh: "loại ss"); SFM coi là 1 pha có phao (đuôi F như SSM…F). PR2506: không ghi tốc độ, vật liệu (nguồn không có); ứng dụng/đặc điểm theo ảnh anh gửi (có phao, đầu nối ống).
 - Ảnh: CM b5925cb132f7 (349 ppi); SFM, SSM KHO_ANH/Bom_chim_nuoc_thai_SS/330209ae11be (ảnh SSM có phao, 301 ppi, đặt nhỏ 76 pt để đủ 300 ppi); PR anh_PR2506.jpg từ ảnh anh gửi 14/12 (602 ppi).
+- Kiểm độc lập (AI khác, 14/12): 4 tệp ĐẠT số, đường, chữ, mâu thuẫn.
 - Kiểm: ve_duong_cong ĐẠT 8/8 tệp; kiem_catalogue ĐẠT 8/8 (bỏ qua 2) cả 4 tệp (PR lần 1 CHƯA ĐẠT 2 điểm uốn do làm tròn 0.1 m → làm tròn 0.01 m).
