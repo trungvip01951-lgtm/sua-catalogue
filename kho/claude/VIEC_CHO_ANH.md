@@ -59,6 +59,7 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D15 | REDPUMP - Bơm trục ngang CM 40-250-11 1.pdf (23/11, QĐ 191) | claude_cm_redpump_20261123 | duyệt hoặc báo lỗi; mức giữa 66.7 / 65.4 / 62.3 / 56.3 m là số suy ra |
 | D16 | AQUARIS - Bơm định lượng TM05050G 1.pdf (30/11, QĐ 194) | claude_tm_aquaris_20261130 | duyệt hoặc báo lỗi; (a) ảnh riêng TM05050G nếu có; (b) SPM, màng, cỡ nối nếu có |
 | D17 | AQUARIS - Bơm cắt rác WC 200WC600-15-45 và 200WC600-20-55 1.pdf (04/12, QĐ 195) | claude_wc200_aquaris_20261204 | duyệt; H tại 1100 m³/h = 5 m (hay 6 / 7 m theo nấc QĐ 19) |
+| D18 | REDPUMP 4 tệp "… CM 40-200-7.5 1 / SFM6-22-0.75F 1 / SSM-250F 1 / PR2506 1.pdf" (14/12, QĐ 196) | claude_redpump_le_20261214 | duyệt |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 
