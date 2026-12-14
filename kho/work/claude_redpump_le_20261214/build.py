@@ -20,16 +20,19 @@ C = {'CM': dict(ser='CM SERIES  ·  CENTRIFUGAL PUMP', title='CLOSE-COUPLED CENT
             mat=[('Casing', 'Grey cast iron'), ('Impeller', 'Cast iron / AISI 304 / Brass'), ('Shaft', '45# steel / AISI 304'), ('Shaft seal', 'Mechanical seal'), ('Bearing', 'Grease-lubricated rolling bearings'), ('T max', '120 °C')],
             app=['Water supply and pressure boosting', 'Industrial water transfer and circulation', 'Irrigation, cooling and heating systems'],
             des=['Single-stage, end-suction, close-coupled design', 'Axial suction DN65, radial discharge DN40', 'Two-pole motor, n ≈ 2900 /min'], qmax_h0=False),
-     'SFM': dict(ser='SUBMERSIBLE SEWAGE PUMP', title='SUBMERSIBLE SEWAGE PUMP', foot='SUBMERSIBLE SEWAGE PUMP', anh=R + '/KHO_ANH/Bom_chim_nuoc_thai_SS/330209ae11be.jpeg', aw=76,
-            desc='Single-phase submersible sewage pump with float switch for automatic operation.', sup='1~ 220–240 V 50 Hz', spd='n ≈ 2850 /min',
-            extra=[('Speed', 'n ≈ 2850 /min'), ('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in'), ('Liquid temp.', 'max +50 °C')],
-            code=None, mat=SSMAT, app=SSAPP, des=SSDES, qmax_h0=True),
+     'SFM': dict(ser='SF SERIES  ·  HIGH HEAD', title='STAINLESS STEEL SUBMERSIBLE PUMP', foot='SF SERIES', anh=W + '/anh_SF_redpump.png', aw=70,
+            desc='Single-phase stainless steel submersible pump, high head, with float switch for automatic operation.', sup='1~ 220–240 V 50 Hz', spd='n ≈ 2850 /min',
+            extra=[('Speed', 'n ≈ 2850 /min (2 poles)'), ('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in')],
+            code=[('SF', 'Model'), ('M', 'Single-phase'), ('6', 'Capacity (m³/h)'), ('22', 'Head (m)'), ('0.75', 'Power (kW)'), ('F', 'Floating switch')],
+            mat=[('Impeller', 'Cast aluminium'), ('Strainer', 'AISI 304 stainless steel'), ('Motor casing', 'AISI 304 stainless steel'), ('Top cover', 'AISI 304 stainless steel'), ('Mechanical seal', 'Graphite / ceramic'), ('Seal oil', 'Oil for food machinery')],
+            app=['Water supply from wells or reservoirs', 'Domestic, civil and industrial applications', 'Garden use and irrigation'],
+            des=['AISI 304 stainless steel construction', 'Rewindable motor', 'Max. liquid temperature +40 °C', 'Max. sand content 0.1 %'], qmax_h0=True),
      'PR': dict(ser='SUBMERSIBLE PUMP', title='SUBMERSIBLE PUMP', foot='SUBMERSIBLE PUMP', anh=W + '/anh_PR2506.jpg', aw=150,
             desc='Compact single-phase submersible pump with float switch for automatic operation.', sup='1~ 220–240 V 50 Hz', spd=None,
             extra=[('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in')],
             code=None, mat=None, app=['Draining tanks, pits and basements', 'Emptying ponds and flooded areas', 'Garden and household water transfer'],
             des=['Float switch with low-water cut-off', 'Stepped hose connector on the discharge', 'Light and compact body'], qmax_h0=True)}
-C['SSM'] = dict(C['SFM'], code=[('SS', 'Submersible sewage pump series'), ('M', 'Single-phase motor'), ('250', 'Rated power (W)'), ('F', 'With float switch')])
+C['SSM'] = dict(C['SFM'], ser='SUBMERSIBLE SEWAGE PUMP', title='SUBMERSIBLE SEWAGE PUMP', foot='SUBMERSIBLE SEWAGE PUMP', anh=R + '/KHO_ANH/Bom_chim_nuoc_thai_SS/330209ae11be.jpeg', aw=76, desc='Single-phase submersible sewage pump with float switch for automatic operation.', extra=[('Speed', 'n ≈ 2850 /min'), ('Power supply', '1~ 220–240 V 50 Hz'), ('Float switch', 'Low-water cut-off'), ('Thermal protection', 'Built-in'), ('Liquid temp.', 'max +50 °C')], mat=SSMAT, app=SSAPP, des=SSDES, code=[('SS', 'Submersible sewage pump series'), ('M', 'Single-phase motor'), ('250', 'Rated power (W)'), ('F', 'With float switch')])
 K = C[T]
 wb = openpyxl.load_workbook(f'{W}/{T}.xlsx', data_only=True)
 md = [r for r in wb['MODEL'].iter_rows(min_row=2, values_only=True)][0]
@@ -68,7 +71,7 @@ for a, b in rows + K['extra']:
 if K['code']:
     y += 16; y = head(28, y, 'MODEL CODE', COL - 56, WHITE) + 4
     for c, d in K['code']:
-        txt(28, y, c, 11, True, PINK); txt(68, y, d, 9, False, WHITE); y += 15
+        txt(28, y, c, 11, True, PINK); txt(68, y, d, 9, False, WHITE); y += 15 if len(K['code']) <= 4 else 13
 if T != 'CM':   # anh 14/12: ghi rõ phao báo cạn + rơ le nhiệt
     y = max(y + 22, 418); bx0 = y - 16
     yy = y + 4; tl = []

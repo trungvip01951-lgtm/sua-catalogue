@@ -17,3 +17,7 @@ Dựng: `python mk_xlsx.py <kho>` → CM/SFM/SSM/PR.xlsx; `tools/ve_duong_cong.p
 - PR2506, SFM6-22-0.75F, SSM-250F: thêm khung PUMP PROTECTION ở cột tối (phao báo cạn – chống chạy khô; rơ le nhiệt trong động cơ – ngắt khi quá nhiệt/quá tải) + 2 dòng MAIN DATA. Số không đổi.
 - CM 40-200/7.5: đường và bảng bắt đầu Q 6 m³/h (59.7 m … 42 m³/h 50.8 m); MAIN DATA "Shut-off head 60 m (Q = 0)", Flow range 6 – 42, Head range 59.7 – 50.8.
 - Kiểm: kiem_catalogue ĐẠT 8/8 (bỏ qua 2) cả 4 tệp; xem trang CM và SSM (claude/_xem/xem_3.png). Lần đầu khung bảo vệ chữ 8.5 pt + tương phản 4.04 → sửa 9 pt, nền DARK.
+
+## Bản 3 SFM6-22-0.75F (14/12/2026, QĐ 198)
+- Anh báo lấy nhầm ảnh SS. Mã thuộc dòng SF áp cao inox (REDPUMP - Bơm chìm nước thải SF áp cao.pdf, work/claude_sf_20261014, tr.1: SFm6-22-0.75F, Q max 12, H max 24.4). Thay ảnh (xref 96 + mặt nạ trong suốt → anh_SF_redpump.png, 463×932, 476 ppi), vật liệu, ứng dụng, +40 °C, cát 0.1 %, giải mã SF/M/6/22/0.75/F. Số Q–H giữ theo anh (H max 25). SSM-250F bản 3 = chữ giống hệt bản 2 (không gửi).
+- Kiểm: kiem_catalogue ĐẠT 8/8 (bỏ qua 2); xem trang claude/_xem/xem_5.png.
