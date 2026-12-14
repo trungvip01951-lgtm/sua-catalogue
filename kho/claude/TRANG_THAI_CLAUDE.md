@@ -42,6 +42,7 @@ Catalogue riêng đã giao, chờ anh duyệt hoặc trả lời (chi tiết + c
 | 14/11 | 50GDL18-15×9 (REDPUMP) | claude_gdl_redpump_20261114 | 1 — hỏi ảnh, điện áp |
 | 04/12 | AQUARIS 200WC600-15-45 + 200WC600-20-55, catalogue riêng (QĐ 195) | claude_wc200_aquaris_20261204 | 1, chờ anh duyệt |
 | 14/12 | REDPUMP CM 40-200/7.5, SFM6-22-0.75F, SSM-250F, PR2506 — 4 catalogue riêng (QĐ 196–197) | claude_redpump_le_20261214 | 2, chờ anh duyệt |
+| 14/12 | PEROTAC 2CDX200/50 5.5 kW, catalogue riêng (QĐ 199) | claude_2cdx_perotac_20261214 | 1, chờ anh duyệt |
 | 30/11 | AQUARIS bơm định lượng TM05050G, catalogue riêng (QĐ 194) | claude_tm_aquaris_20261130 | 1, chờ anh duyệt |
 | 29/11 | REDPUMP WC → bản WCD (QĐ 193), tệp riêng, chờ anh chốt phạm vi | claude_wcd_redpump_20261129 | 1 |
 | 26/11 | AQUARIS WC 6 mã (QĐ 192) — ĐANG LÀM, chờ anh trả lời mã 100WC100-15-5.5; khoá WC_AQUARIS_6MA còn giữ | claude_wc_aquaris_20261126 | chưa có tệp |
