@@ -60,7 +60,7 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D16 | AQUARIS - Bơm định lượng TM05050G 1.pdf (30/11, QĐ 194) | claude_tm_aquaris_20261130 | duyệt hoặc báo lỗi; (a) ảnh riêng TM05050G nếu có; (b) SPM, màng, cỡ nối nếu có |
 | D17 | AQUARIS - Bơm cắt rác WC 200WC600-15-45 và 200WC600-20-55 1.pdf (04/12, QĐ 195) | claude_wc200_aquaris_20261204 | duyệt; H tại 1100 m³/h = 5 m (hay 6 / 7 m theo nấc QĐ 19) |
 | D18 | REDPUMP 4 tệp "… CM 40-200-7.5 2 / SFM6-22-0.75F 3 / SSM-250F 2 / PR2506 2.pdf" (14/12, QĐ 196–198) | claude_redpump_le_20261214 | duyệt |
-| D19 | PEROTAC - Bơm trục ngang 2CDX200-50 5.5kW 1.pdf (14/12, QĐ 199) | claude_2cdx_perotac_20261214 | duyệt; H tại 16 m³/h = 49.8 m SUY RA |
+| D19 | PEROTAC - Bơm trục ngang 2CDX200-50 5.5kW 2.pdf (14/12, QĐ 199–200) | claude_2cdx_perotac_20261214 | duyệt; H tại 16 m³/h = 49.8 m SUY RA |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 

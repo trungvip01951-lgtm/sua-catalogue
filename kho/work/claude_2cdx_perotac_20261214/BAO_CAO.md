@@ -7,3 +7,6 @@ Dựng: `python mk_xlsx.py <kho> 2CDX.xlsx`; tools/ve_duong_cong.py → qh/bieu_
 - Bỏ: dòng điện (8.7 A là của 3.7 kW), model 1 pha, câu tụ điện/1 pha/DNA của bản chuẩn. Họng G1½ / 1" theo DU_LIEU.
 - Chữ (điều kiện, vật liệu, ứng dụng, TECHNICAL DATA): lấy bằng mã từ PEROTAC - Bơm trục ngang 2CDX.pdf tr.1. Ảnh KHO_ANH/Bom_truc_ngang_2CDX/da662f95a131.jpeg (486×314, "CẦN THAY KHI CÓ DỊP") đặt 116 pt = 302 ppi nên ảnh nhỏ; logo f05538b98e09.
 - Kiểm: ve_duong_cong ĐẠT 2/2; kiem_catalogue ĐẠT 8/8 (bỏ qua 2); xem trang claude/_xem/xem_7.png.
+
+## Bản 2 (QĐ 200)
+- Họng hút / xả theo anh 49 / 34 mm → ghi 1½" / 1" (Ø 49 / 34 mm). kiem_catalogue ĐẠT 8/8.

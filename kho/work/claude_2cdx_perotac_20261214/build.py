@@ -56,7 +56,7 @@ ANH = R + '/KHO_ANH/Bom_truc_ngang_2CDX/da662f95a131.jpeg'; pi = pymupdf.Pixmap(
 p.insert_image(pymupdf.Rect(ML + (LW - AW) / 2, 90, ML + (LW + AW) / 2, 90 + AH), filename=ANH)
 y = head(ML, 90 + AH + 18, 'MAIN DATA', LW)
 for a, b in [('Power P2', f'{md[3]:g} kW / {md[4]:g} HP'), ('Max. flow', f'{Q1:g} m³/h'), ('Max. head', f'{QH[Q0]:g} m'), ('Power supply', '3~ 380–415 V 50 Hz'),
-             ('Suction / discharge', f'{md[9]} / {md[10]}'), ('Motor', '2-pole  ·  Class F  ·  IP55')]:
+             ('Suction / discharge', '1½" / 1"  (Ø 49 / 34 mm)'), ('Motor', '2-pole  ·  Class F  ·  IP55')]:
     p.draw_rect(pymupdf.Rect(ML, y - 9.5, ML + LW, y + 3.5), color=None, fill=BAND) if (y // 1) % 2 == 0 else None
     txt(ML + 4, y, a, 8.5, True, GREY); txt(ML + 100, y, b, 9, True, NAVY); y += 14
 y = head(ML, y + 10, 'OPERATING CONDITIONS', LW); y = bullets(ML, y, COND, LW)
