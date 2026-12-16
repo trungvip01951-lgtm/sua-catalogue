@@ -85,6 +85,6 @@ Lệnh ngắn vẫn được: "Sửa CM PEROTAC: CM 32-160/2.2 H tại Q 12: 32 
 3. Trang có đường cong có khối điều kiện.
 4. Ảnh đạt mục 1, đã soi 3 nền; ảnh tự tạo/vẽ lại đã được anh duyệt.
 5. 3 bản cùng dòng khác ≥ 5/6 trục; số giống nhau từng ký tự.
-6. Một AI khác kiểm thẩm mỹ độc lập trên PDF thật.
+6. Kiểm thẩm mỹ trên PDF thật theo bậc ở QUY_TAC_HIEN_HANH 8.6 (≥ 3 trang, ảnh đại diện mới, hoặc trước khi nhận vào bản đã duyệt: một AI khác kiểm độc lập).
 7. Phiếu QA có hai mục riêng **KHÁC GIAO DIỆN GIỮA CÁC HÃNG** và **ĐƯỜNG CONG ĐỀU**; mỗi yêu cầu ghi ĐẠT / CHƯA ĐẠT / CHƯA THỂ XÁC MINH, kèm tệp, mã kiểm, trang đã xem, người kiểm.
 8. Thiếu dữ liệu thì không đoán, không điền 0 — ghi CHƯA THỂ XÁC MINH và hỏi anh.
