@@ -1,6 +1,6 @@
 # QUY TẮC HIỆN HÀNH — dự án Sửa catalogue
 
-Phiên bản 2026.11.14 (gộp ngày 13/10/2026 theo QĐ 147–149; thêm 4.14–4.15 theo QĐ 158 ngày 23/10/2026; 14/11/2026 gộp QĐ 159–183: 4.16–4.18, ngoại lệ ở mục 1, 3, 4.9, 5, 6). Đây là tệp quy tắc DUY NHẤT đang áp dụng.
+Phiên bản 2026.12.16 (gộp ngày 13/10/2026 theo QĐ 147–149; thêm 4.14–4.15 theo QĐ 158 ngày 23/10/2026; 14/11/2026 gộp QĐ 159–183: 4.16–4.18, ngoại lệ ở mục 1, 3, 4.9, 5, 6; 16/12/2026 gộp QĐ 184–201: điều chung vào mục 3 (QĐ 188, 189), 4.16 (QĐ 192, 196), 8.6 và 8.11 (QĐ 201) — các QĐ còn lại trong 184–200 là lệnh riêng một catalogue (tra khi cần: `tools/ghi_so.py qd-xem <số>`), không cần đọc khi làm việc khác). Đây là tệp quy tắc DUY NHẤT đang áp dụng.
 Thứ tự đọc đầu phiên: **tệp này → rules/HO_SO_HANG.md → rules/CHUAN_TRINH_BAY.md → claude/TRANG_THAI_CLAUDE.md**.
 Ưu tiên khi lệch: lời anh Trung mới nhất (đúng phạm vi anh nói) > tệp này > mọi tệp cũ (rules/QUY_TAC_CUNG_HIEN_HANH.md, rules/QUY_TAC_ANH_TRUNG.md, procedures/, knowledge/, archive/).
 
@@ -56,6 +56,7 @@ Danh sách đổi mã đầy đủ ngày 09/10 (dùng cho dự án web): claude/
 - SP: 2 / 2.5 / 3 inch có 1 pha; 4 inch ≤ 2.2 kW có 1 pha; 6 inch không 1 pha (QĐ 130 câu 15); 5 inch chỉ 3 pha (QĐ 136 — điều phối tự chọn, chờ anh xem).
 - SA PEROTAC, REDPUMP: mã 3 kW ở dải 4SA6, 4SA10 có thêm bản 1 pha (QĐ 140).
 - Tốc độ ghi theo nguồn từng sản phẩm (2950 / 2900 / 2850…); không áp một số cho mọi bơm (PVI 7; QĐ 114). Chữ trên trang ghi "n ≈ … /min" như 62 bản đã duyệt; khối điều kiện do tools/ve_duong_cong.py vẽ ghi "min⁻¹". Nguồn không có số cực / tốc độ thì KHÔNG ghi (không lấy số mặc định 2 cực 2900).
+- CDLF: ghi n ≈ 2900 /min cho MỌI dải, kể cả 120, 150, 200 (nguồn ghi 2950) (QĐ 188). Đầu bơm (Pump head) CDLF mọi dải là inox — "Stainless steel | AISI304" (mác AISI304 suy theo các bảng CDLF khác, anh chưa nêu mác); dòng gang khác (Base plate, Bracket) giữ (QĐ 189).
 - Họng xả bơm giếng: thân 6" = 3"; thân 5" = 2½"; thân 4" dải 4/6/8/10 = 1½", dải 12/16 = 2" (PVI 9; DHX). Dải 4" khác: giữ nguồn.
 - HP theo nguồn. CM AQUARIS: IP55, chất lỏng tối đa 120 °C, cánh bơm ghi như PEROTAC (QĐ 66, 102). Trục CM: PEROTAC và AQUARIS AISI 316, REDPUMP AISI 304 (LAB 3; QĐ 114).
 
@@ -77,7 +78,7 @@ Danh sách đổi mã đầy đủ ngày 09/10 (dùng cho dự án web): claude/
 14. Bảng Q–H chia NHIỀU MỨC như catalogue khác: nguồn chỉ có vài điểm (max/min/điểm làm việc) thì thêm các mức Q tròn, bước đều từ 0 (hoặc Qmin) đến Qmax, khoảng 6–10 mức; H mức thêm theo đường cong trơn qua điểm khoá, làm tròn như nguồn, ghi SUY RA (QĐ 158).
 15. Đường đặc tính vẽ CONG MỀM MẠI, không bẻ góc tại điểm bảng: tools/ve_duong_cong.py nối bằng spline bậc 3 qua đúng điểm, spline chỉ được làm mềm góc, không đổi dáng: dùng PCHIP khi spline làm H tăng, vượt điểm khoá, thêm điểm uốn/đoạn phẳng (mục 2) hoặc lệch PCHIP > 2% biên độ H; vẫn giữ mục 1–3 (QĐ 158).
 
-16. Catalogue riêng theo báo giá (anh gửi báo giá + "làm catalogue con này"): số trong báo giá thắng số DU_LIEU trong phạm vi catalogue riêng đó; KHÔNG sửa DU_LIEU và bản đã duyệt (QĐ 159, 161, 164, 167). Cặp Q–H ghi trong báo giá là ĐIỂM LÀM VIỆC, đường phải đi đúng điểm đó và đánh dấu trên biểu đồ (QĐ 162, 168, 173); là giá trị max chỉ khi anh ghi "max". Thiếu Hmax / Qmax thì hỏi anh một lần; có đủ Hmax – điểm làm việc – Qmax thì được dựng đường qua 3 điểm, ghi SUY RA (QĐ 181).
+16. Catalogue riêng theo báo giá (anh gửi báo giá + "làm catalogue con này"): số trong báo giá thắng số DU_LIEU trong phạm vi catalogue riêng đó; KHÔNG sửa DU_LIEU và bản đã duyệt (QĐ 159, 161, 164, 167). Cặp Q–H ghi trong báo giá là ĐIỂM LÀM VIỆC, đường phải đi đúng điểm đó và đánh dấu trên biểu đồ (QĐ 162, 168, 173); là giá trị max chỉ khi anh ghi "max". Anh dặn không đánh dấu điểm làm việc thì không đánh dấu (QĐ 192). Thiếu Hmax / Qmax thì hỏi anh một lần; có đủ Hmax – điểm làm việc – Qmax thì được dựng đường qua 3 điểm, ghi SUY RA (QĐ 181). Giá trong báo giá KHÔNG đưa vào catalogue; Q max của bơm chìm hiểu là tại H = 0 (cách hiểu dùng ở QĐ 196, anh chưa bác); anh bảo "mỗi mã 1 catalogue" thì mỗi mã một PDF (QĐ 196).
 17. WC: hai số giữa mã (NN WC <Q>-<H>-<kW>, vd 200WC350-22-37 = 350 m³/h tại 22 m) là ĐIỂM LÀM VIỆC; đường của mọi mã phải đi đúng điểm này (QĐ 177).
 18. Anh cho Qmin / Hmin: đường và bảng chỉ chạy từ Qmin đến Qmax, không vẽ về Q = 0 (QĐ 182).
 
@@ -126,8 +127,8 @@ Danh sách đổi mã đầy đủ ngày 09/10 (dùng cho dự án web): claude/
 
 ## 9. Cách cập nhật quy tắc về sau
 
-1. Anh ra quyết định mới → chép nguyên văn vào cuối rules/QUYET_DINH_ANH.md (số tiếp theo, ngày giờ, phiên). CHỈ ghi ở tệp này; không tạo tệp claude/QUYET_DINH_ANH_<ngày>.md riêng (3 tệp cũ 15/10, 16/10, 23/10 đã chép thành QĐ 181–183).
-2. Cùng lượt sửa điều liên quan trong tệp này (ghi số QĐ mới) và đánh "(đã thay bởi mục N)" vào mục cũ trong nhật ký; sửa HO_SO_HANG (.md và .json cùng lúc) hoặc CHUAN_TRINH_BAY nếu chạm tới.
+1. Anh ra quyết định mới → chép nguyên văn vào cuối rules/QUYET_DINH_ANH.md bằng `python tools/ghi_so.py qd "<nguyên văn + điều phối hiểu>" --phien <PHIÊN>` (tự đánh số tiếp theo, không phải đọc cả sổ; tra QĐ cũ bằng `ghi_so.py qd-xem <số>` / `qd-tim <từ khoá>`). CHỈ ghi ở tệp này; không tạo tệp claude/QUYET_DINH_ANH_<ngày>.md riêng (3 tệp cũ 15/10, 16/10, 23/10 đã chép thành QĐ 181–183).
+2. QĐ là điều CHUNG (áp cho nhiều catalogue) → cùng lượt sửa điều liên quan trong tệp này (ghi số QĐ mới); QĐ chỉ là lệnh riêng một catalogue → không gộp, ghi ở work/<việc>/BAO_CAO.md. Đánh "(đã thay bởi mục N)" vào mục cũ trong nhật ký; sửa HO_SO_HANG (.md và .json cùng lúc) hoặc CHUAN_TRINH_BAY nếu chạm tới.
 3. Nếu là lỗi: thêm một dòng vào rules/LOI_DA_GAP.md và phép kiểm vào tools/kiem_catalogue.py.
 4. Tăng số phiên bản ở dòng đầu tệp này; niêm phong lại bằng `tools/niem_phong.py "<lý do>"` (rồi `claude/cat.py health` phải "changed": []); báo anh 1 dòng.
 5. Không bao giờ xoá rules/, DU_LIEU/, KHO_ANH/, templates/, CATALOG SUA/; nháp để ngoài kho.
