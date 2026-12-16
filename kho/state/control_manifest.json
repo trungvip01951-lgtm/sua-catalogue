@@ -1,5 +1,5 @@
 {
-  "sealed_utc": "2026-12-04T07:31:00.555739+00:00",
+  "sealed_utc": "2026-12-16T01:05:30.418096+00:00",
   "files": [
     {
       "relative_path": "README.md",
@@ -13,13 +13,13 @@
     },
     {
       "relative_path": "AGENTS.md",
-      "sha256": "1b01aa0afbbec5820ab1e9841094abff13586c8b57f411417b333cdca9a1e241",
-      "bytes": 4275
+      "sha256": "0b80cc05b4a30c89e8a4a93a760190284ea1e4ab10e748797ae21b95f04d72ac",
+      "bytes": 4717
     },
     {
       "relative_path": "CLAUDE.md",
-      "sha256": "770725fa64c025ed4975a2eeec25342a259a371f6f854b39868195585cf3738c",
-      "bytes": 1432
+      "sha256": "95d65705f2b0da19548cde70e6dae22d78a2679b8d93813974a465ae4a66571d",
+      "bytes": 1524
     },
     {
       "relative_path": "manifest.json",
@@ -268,8 +268,8 @@
     },
     {
       "relative_path": "rules/QUY_TAC_HIEN_HANH.md",
-      "sha256": "ee33ed6cf24c3428df5c7e7e318ff781b3824973e63bdba7d319503b52aec0d7",
-      "bytes": 19454
+      "sha256": "f7ef0dd1bc2dd99f6652570a3d54659b9d1862e6adcea21953ebb2d297a6c9e4",
+      "bytes": 21086
     },
     {
       "relative_path": "rules/HO_SO_HANG.md",
@@ -283,13 +283,13 @@
     },
     {
       "relative_path": "rules/CHUAN_TRINH_BAY.md",
-      "sha256": "c21b32bb69901ae991d3631e07feb1cc937de4662ec720765f937a3c50846af0",
-      "bytes": 10875
+      "sha256": "99ca15eed374c02a9e20403058491a66aa53e3da4f8f5872a4c8fb5e8edd1cd0",
+      "bytes": 11013
     },
     {
       "relative_path": "rules/LOI_DA_GAP.md",
-      "sha256": "f6ea9085f275c6ce2db64492557b8660aa0513b158a6be1698d49f21397aec32",
-      "bytes": 11403
+      "sha256": "847c3187151be1ee30733eabdbf8a88d5d86c972b66eabc434d3ffe0d2beeb7e",
+      "bytes": 12425
     },
     {
       "relative_path": "tools/kiem_catalogue.py",

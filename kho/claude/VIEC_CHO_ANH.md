@@ -1,4 +1,4 @@
-# Việc đang chờ anh Trung — cập nhật 14/11/2026 (mục A–C cũ kiểm 13/10; mục D–E thêm 14/11)
+# Việc đang chờ anh Trung — cập nhật 16/12/2026 (mục A–C cũ kiểm 13/10; mục D–E từ 14/11; NƠI GỐC DUY NHẤT danh sách chờ duyệt — ghi bằng tools/ghi_so.py bang / viec)
 
 Mỗi mục: việc gì, cần anh trả lời gì, nguồn (đã grep kiểm ngày 13/10). Anh trả lời xong thì ghi nguyên văn vào rules/QUYET_DINH_ANH.md, làm việc, rồi xoá mục ở đây (ghi "ĐÃ XONG <ngày>"). Số "QĐ" là số mới trong rules/QUYET_DINH_ANH.md.
 
@@ -36,7 +36,7 @@ Mỗi mục: việc gì, cần anh trả lời gì, nguồn (đã grep kiểm ng
 - Vá hay dựng lại: VÁ đúng chỗ, giữ khổ và bố cục bản đã duyệt (anh chọn 1.1).
 - Cột dòng điện A: nguồn không có A thì bỏ cột A (anh chọn 2.1).
 
-## D. Catalogue riêng theo báo giá giao từ 15/10 đến 14/11 — chờ anh duyệt ("duyệt <tên>") hoặc báo lỗi
+## D. Catalogue riêng theo báo giá giao từ 15/10 — chờ anh duyệt ("duyệt <tên>") hoặc báo lỗi
 
 Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số nào là NGUỒN, số nào SUY RA. Anh duyệt bản nào thì báo để chép vào CATALOGUE DA DUYET (nếu anh muốn lưu ở đó).
 
@@ -61,9 +61,12 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D17 | AQUARIS - Bơm cắt rác WC 200WC600-15-45 và 200WC600-20-55 1.pdf (04/12, QĐ 195) | claude_wc200_aquaris_20261204 | duyệt; H tại 1100 m³/h = 5 m (hay 6 / 7 m theo nấc QĐ 19) |
 | D18 | REDPUMP 4 tệp "… CM 40-200-7.5 2 / SFM6-22-0.75F 3 / SSM-250F 2 / PR2506 2.pdf" (14/12, QĐ 196–198) | claude_redpump_le_20261214 | duyệt |
 | D19 | PEROTAC - Bơm trục ngang 2CDX200-50 5.5kW 2.pdf (14/12, QĐ 199–200) | claude_2cdx_perotac_20261214 | duyệt; H tại 16 m³/h = 49.8 m SUY RA |
+| D20 | REDPUMP - Bơm cắt rác WCD 1.pdf (29/11, QĐ 193) | claude_wcd_redpump_20261129 | chốt phạm vi: chỉ tệp riêng hay thay bản chính + DU_LIEU + quy tắc WC/WCD (QĐ 12) |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 
 10. **Bản chuẩn 3 hãng của sách RPX** ("Redpump là rpx perotac là prx aquaris mà aqx … thông số chuẩn hãng k sửa gì", 29/10): chờ anh trả lời 3 câu — thứ tự họng trong tên (xả–hút hay hút–xả); có giữ hậu tố "/kW" trong tên không; làm đủ mọi mã của sách mẫu hay chỉ một số cỡ.
 11. **Đề xuất sau rà soát 14/11** (QĐ 184): claude/RA_SOAT_20261114.html — anh đánh số mục đồng ý / không.
+
+12. **AQUARIS WC 6 mã (QĐ 192, work/claude_wc_aquaris_20261126, khoá WC_AQUARIS_6MA còn giữ):** mã 100WC100-15-5.5 có cột áp max 15 m trùng cột áp điểm làm việc — chờ anh trả lời cột áp max.
 

@@ -9,7 +9,7 @@ Chủ dự án: anh Trung (công ty Trung Kiên; 3 hãng PEROTAC, REDPUMP, AQUAR
 3. rules/CHUAN_TRINH_BAY.md — chuẩn ảnh, biểu đồ, bảng, chữ, tệp; mẫu lệnh; định nghĩa hoàn thành.
 4. claude/TRANG_THAI_CLAUDE.md — đang ở đâu, nơi gốc dữ liệu.
 
-Tra khi cần: rules/QUYET_DINH_ANH.md (nhật ký nguyên văn lời anh, số "QĐ N"), rules/LOI_DA_GAP.md, claude/VIEC_CHO_ANH.md, claude/LOI_ANH_BAO.md, procedures/ (cách làm thời catfix), templates/<nhóm>/ (mã dựng đạt). Sổ dài (TIEN DO.md, state/CURRENT_CHECKPOINT.md) chỉ tra theo từ khoá.
+Tra bằng lệnh, không đọc cả tệp (QĐ 201): một mã → `python tools/tra_ma.py "<mã>"`; quyết định → `python tools/ghi_so.py qd-xem <số>` / `qd-tim <từ khoá>`; việc chờ anh → `ghi_so.py viec-xem`. Tra khi cần: rules/QUYET_DINH_ANH.md (nhật ký nguyên văn lời anh, số "QĐ N"), rules/LOI_DA_GAP.md, claude/VIEC_CHO_ANH.md, claude/LOI_ANH_BAO.md, procedures/ (cách làm thời catfix), templates/<nhóm>/ (mã dựng đạt). Sổ dài (TIEN DO.md, state/CURRENT_CHECKPOINT.md) chỉ tra theo từ khoá.
 
 ## Hai cửa kiểm trước khi ký đạt
 
@@ -25,7 +25,7 @@ Phiếu QA ghi riêng hai mục này, kèm tệp, mã kiểm SHA, trang đã xem
 - Ứng viên lưu tệp mới trong thư mục việc riêng; bản chính chỉ nhận đúng byte ứng viên đã nghiệm thu, sau khi sao lưu và đọc lại mã kiểm.
 - Không xoá tệp. Tệp bỏ thì chuyển sang archive/ và ghi archive/DA_CHUYEN_<ngày>.csv; bản catalogue bị thay sao lưu sang history/ qua tools/nhan_ban_chinh.py. Không bao giờ dọn rules/, DU_LIEU/, KHO_ANH/, templates/, CATALOG SUA/.
 - Catalogue riêng theo báo giá (việc chính từ 15/10): làm trong work/claude_<việc>_<ngày>/ theo QUY_TAC_HIEN_HANH 4.16–4.18 — số báo giá là điểm làm việc, không sửa DU_LIEU và bản đã duyệt, số dựng ghi SUY RA trong BAO_CAO.md.
-- Quyết định của anh chỉ ghi ở rules/QUYET_DINH_ANH.md (số QĐ tiếp theo), cùng lượt sửa quy tắc liên quan.
+- Quyết định của anh chỉ ghi ở rules/QUYET_DINH_ANH.md bằng `tools/ghi_so.py qd` (tự đánh số tiếp theo); QĐ chung thì cùng lượt sửa quy tắc liên quan. Mã dựng mới dùng bộ chung `tools/dung_trang.py` (mẫu: templates/catalogue/MAU_DUNG_TRANG/); nhìn PDF bằng `tools/xem_trang.py` (một ảnh ghép).
 - Thiếu dữ liệu: không đoán, không điền 0 — ghi CHƯA THỂ XÁC MINH và hỏi anh (gom câu hỏi một lần, dẫn chứng cụ thể, lựa chọn đánh số).
 
 ## Phối hợp nhiều AI (Claude, ChatGPT/Codex cùng làm trên kho này)

@@ -9,7 +9,7 @@ In ra (ngắn):
      tóm tắt Q–H (số điểm, Q min–max, H max–min; --qh in đủ cặp Q:H).
   2. Catalogue đã duyệt (CATALOG SUA/CATALOGUE DA DUYET) có mã: tệp + trang.
   3. Ảnh trên các trang đó theo KHO_ANH/DANH_MUC.csv (tệp ảnh, trạng thái ĐẠT/CẦN THAY…).
-  4. Catalogue riêng trong work/ có nhắc mã (BAO_CAO.md) và số QĐ có nhắc mã.
+  4. PDF catalogue riêng trong work/ có mã (tệp + trang; LOI_DA_GAP A24), BAO_CAO.md và số QĐ có nhắc mã.
 So khớp: bỏ khoảng trắng, không phân biệt hoa/thường, "/" và "-" coi như nhau.
 Chữ PDF đọc một lần rồi giữ ở bộ đệm ngoài kho ($HOME/.cache/sua_catalogue/), tự đọc lại khi PDF đổi.
 Chỉ ĐỌC, không ghi gì vào kho. Số in ra là số trong tệp gốc — không suy ra.
@@ -89,8 +89,8 @@ def chu_pdf():
             cache = {}
     doi = False
     out = {}
-    for p in sorted(DD.glob('*/*.pdf')):
-        rel = str(p.relative_to(DD)); st = p.stat(); key = f'{st.st_size}:{int(st.st_mtime)}'
+    for p in sorted(DD.glob('*/*.pdf')) + sorted((K / 'work').glob('*/*.pdf')):
+        rel = str(p.relative_to(DD)) if DD in p.parents else 'work/' + str(p.relative_to(K / 'work')); st = p.stat(); key = f'{st.st_size}:{int(st.st_mtime)}'
         c = cache.get(rel)
         if not c or c['key'] != key:
             with pymupdf.open(p) as d:
@@ -117,13 +117,14 @@ def main():
         print(x)
     if len(dl) > a.max * 2:
         print(f'  … còn {len(dl) - a.max * 2} dòng (thêm --hang hoặc gõ mã đầy đủ hơn)')
-    trang = {}
+    trang, trang_wk = {}, {}
     for rel, c in chu_pdf().items():
-        if hang and not rel.upper().startswith(hang):
+        ten = rel.split('/')[-1].upper()
+        if hang and not ten.startswith(hang):
             continue
         tr = [i + 1 for i, t in enumerate(c['trang']) if q in t]
         if tr:
-            trang[rel] = tr
+            (trang_wk if rel.startswith('work/') else trang)[rel] = tr
     print(f'2. Catalogue đã duyệt có mã: {len(trang)} tệp')
     for rel, tr in list(trang.items())[: a.max]:
         print(f'  {rel} — tr. {",".join(map(str, tr))}')
@@ -148,7 +149,10 @@ def main():
         m = re.match(r'^(\d+)\. \[', l)
         if m and q in chuan(l):
             qd.append(m.group(1))
-    print(f'4. Việc trong work/ có nhắc mã: {", ".join(wk) or "không"}')
+    print(f'4. PDF trong work/ (catalogue riêng, CHƯA duyệt) có mã: {len(trang_wk)} tệp')
+    for rel, tr in list(trang_wk.items())[: a.max]:
+        print(f'  {rel} — tr. {",".join(map(str, tr))}')
+    print(f'   BAO_CAO.md trong work/ có nhắc mã: {", ".join(wk) or "không"}')
     print(f'   QĐ có nhắc mã: {", ".join(qd) or "không"} (đọc: python tools/ghi_so.py qd-xem <số>)')
 
 
