@@ -10,7 +10,7 @@ Mỗi mục: việc gì, cần anh trả lời gì, nguồn (đã grep kiểm ng
 
 3b. **Dòng SF mới (Showfou SF áp cao) — 3 tệp AQUARIS/PEROTAC/REDPUMP "Bơm chìm nước thải SF áp cao" (QĐ 154).** Đã giao anh 14/10 để anh tự cập nhật. Muốn đưa vào CATALOGUE DA DUYET + DU_LIEU/SF.xlsx + KHO_ANH thì anh báo "duyệt SF". Tệp: work/claude_sf_20261014/ (BAO_CAO.md).
 
-3c. **PEROTAC cụm 2 bơm MHI-Q (MHI-403Q, MHI-1604Q) — ỨNG VIÊN 07 (14/10, QĐ 155).** Cần anh: duyệt catalogue + ảnh đại diện; xác nhận các câu suy từ ảnh (van chặn từng bơm, bình áp, đồng hồ, cảm biến, tủ biến tần inox, ống góp inox, ứng dụng chung cư/khách sạn/văn phòng). Tệp: work/claude_mhi2_20261014/ (2d4209d8bf42; BAO_CAO.md).
+3c. **[XONG 17/12 — thay bằng PEROTAC/REDPUMP/AQUARIS - Cụm tăng áp biến tần 2IVT-MHI, anh duyệt QĐ 206]** ~~PEROTAC cụm 2 bơm MHI-Q (MHI-403Q, MHI-1604Q) — ỨNG VIÊN 07 (14/10, QĐ 155).~~ Cần anh: duyệt catalogue + ảnh đại diện; xác nhận các câu suy từ ảnh (van chặn từng bơm, bình áp, đồng hồ, cảm biến, tủ biến tần inox, ống góp inox, ứng dụng chung cư/khách sạn/văn phòng). Tệp: work/claude_mhi2_20261014/ (2d4209d8bf42; BAO_CAO.md).
 
 ## B. Thông số chờ anh chốt
 
@@ -62,7 +62,6 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D18 | REDPUMP 4 tệp "… CM 40-200-7.5 2 / SFM6-22-0.75F 3 / SSM-250F 2 / PR2506 2.pdf" (14/12, QĐ 196–198) | claude_redpump_le_20261214 | duyệt |
 | D19 | PEROTAC - Bơm trục ngang 2CDX200-50 5.5kW 2.pdf (14/12, QĐ 199–200) | claude_2cdx_perotac_20261214 | duyệt; H tại 16 m³/h = 49.8 m SUY RA |
 | D20 | REDPUMP - Bơm cắt rác WCD 1.pdf (29/11, QĐ 193) | claude_wcd_redpump_20261129 | chốt phạm vi: chỉ tệp riêng hay thay bản chính + DU_LIEU + quy tắc WC/WCD (QĐ 12) |
-| D21 | 3 hãng PEROTAC / REDPUMP / AQUARIS - Cụm tăng áp biến tần 2IVT-MHI (UNG VIEN 01).pdf (17/12, QĐ 203–204) | claude_2ivt_20261217 | duyệt cả 3 để đưa vào CATALOGUE DA DUYET; ảnh cụm bơm (MHI-Q_PEROTAC_v4) dùng chung 3 hãng |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 

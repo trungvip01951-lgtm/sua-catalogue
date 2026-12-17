@@ -1,4 +1,4 @@
-CATALOGUE ĐÃ DUYỆT — cập nhật 16/11/2026 08:40 UTC (nhan_ban_chinh.py: AQUARIS - Bơm cắt rác WC.pdf)
+CATALOGUE ĐÃ DUYỆT — cập nhật 17/12/2026 09:21 UTC (nhan_ban_chinh.py: AQUARIS - Cụm tăng áp biến tần 2IVT-MHI.pdf)
 Mỗi hãng một thư mục con. Tệp ở đây là bản sao đúng từng byte của bản anh Trung đã duyệt. Bản bị thay được sao lưu sang history/<UTC>_<tên>/ bằng tools/nhan_ban_chinh.py (không xoá). Mã kiểm = 12 ký tự đầu SHA-256.
 
 AQUARIS
@@ -22,6 +22,7 @@ AQUARIS
   - AQUARIS - Máy khuấy chìm 4MIX.pdf  |  mã kiểm e41ae95ea30b  |  0.3 MB  |  Bản 08/10. Toàn thân inox SUS304. Lượt 15: cáp "UL STOW".
   - AQUARIS - Bơm cắt rác WC.pdf  |  mã kiểm dad9fa2667cd  |  0.6 MB  |  QĐ 190 (16/11/2026): thêm mã 200WC350-22-37 vào trang 200WC.  Bản 09/10: thêm 100WC100-40-18.5 (18,5 kW); 100WC100-50-22 Q240 = 8 m.  Bản 08/10. Họng 250 theo số anh chốt 07/10 (1100 m³/h; 17/20/24 m). Lượt 16: xoá tem trên nắp động cơ tr.4–5. Đã là bản chính trong BẢN MỚI 03-10.
   - AQUARIS - Bơm trục ngang 2CDX.pdf  |  mã kiểm 9537165202cc  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
+  - AQUARIS - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 19a9a0c972de  |  0.6 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
 
 PEROTAC
   - PEROTAC - Bơm trục ngang DWO (bản 2 trang).pdf  |  mã kiểm 5cb08ed9a2e5  |  0.2 MB  |  Bản 08/10. 7 cỡ; bản 2 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
@@ -45,6 +46,7 @@ PEROTAC
   - PEROTAC - Bơm trục ngang 2CDX.pdf  |  mã kiểm 5ab141cdf63d  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
   - PEROTAC - Bơm chìm nước thải FC.pdf  |  mã kiểm bfdebd99876b  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
   - PEROTAC - Bơm chìm nước thải FC inox.pdf  |  mã kiểm b3e1bb621dda  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
+  - PEROTAC - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 77fa032bf188  |  0.5 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
 
 REDPUMP
   - REDPUMP - Bơm trục ngang DWO (bản 2 trang).pdf  |  mã kiểm 997f4f324b30  |  0.3 MB  |  Bản 08/10. 7 cỡ; bản 2 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
@@ -68,3 +70,4 @@ REDPUMP
   - REDPUMP - Bơm trục ngang 2CDX.pdf  |  mã kiểm 9f9cc7a3af04  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
   - REDPUMP - Bơm chìm nước thải FC.pdf  |  mã kiểm 50c62091820f  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
   - REDPUMP - Bơm chìm nước thải FC inox.pdf  |  mã kiểm 65a7a53537a4  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
+  - REDPUMP - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 3932fe71c617  |  0.6 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
