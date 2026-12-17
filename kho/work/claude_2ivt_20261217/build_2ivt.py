@@ -131,7 +131,7 @@ def qh_table(pg, x, y, w, m):
         pg.t(x + 5, y + 10.7, lab, 8.3, True, NAVY)
         for i, q in enumerate(qs):
             v = d.get(q)
-            s = '–' if v is None else g(v)
+            s = '–' if v is None else g(round(v, 1))
             pg.t(x + c0 + cw * i + cw / 2, y + 10.7, s, 8.3, False, TXT, 'c')
         y += 15
     for i in range(len(qs) + 1): xx = x + c0 + cw * i if i else x + c0; pg.line((xx, y0 + 26), (xx, y), LINE, 0.4)
@@ -201,7 +201,7 @@ def main():
                          f"DN{b['hut']} / DN{b['xa']}", '%.1f' % b['ap_cai_dat_bar']])
     y = grid_table(pg, ML, y - 8, cols, rows, z=8.2)
     y0 = y + 22
-    yy = head(pg, ML, y0, 'SELECTION CHART  ·  2 PUMPS IN PARALLEL', 470)
+    yy = head(pg, ML, y0, 'SELECTION CHART  ·  1 PUMP RUNNING (ALTERNATING OPERATION)', 470)
     d, r = chart(pg, ML, yy, W + '/chart_tong.pdf', 470)
     xr = ML + 470 + 24; wr = MR - xr
     yy = head(pg, xr, y0, 'MODEL CODE', wr)

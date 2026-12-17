@@ -37,13 +37,13 @@ QR = {}
 for r in du['QH'].iter_rows(min_row=2, values_only=True):
     if r[0] == 'PEROTAC': QR.setdefault(r[1], []).append((r[2], r[3]))
 PS = {r[1]: r for r in du['IVT_MHI'].iter_rows(min_row=2, values_only=True) if r[0] == 'PEROTAC'}
-SETS = [('405', 1), ('803', 1), ('804', 1), ('1604', 4)]     # (mã, bước Q 1 bơm m³/h)
+SETS = [('405', 1), ('803', 2), ('804', 2), ('1604', 4)]     # (mã, bước Q 1 bơm m³/h)
 def kv(s):
     return dict(x.strip().split('=', 1) for x in s.split(';') if '=' in x and x.strip().split('=', 1)[0] in ('Hmax', 'H danh định', 'Qmax', 'Q danh định'))
 wb = openpyxl.Workbook(); ws = wb.active; ws.title = 'THONG_TIN'
 for r in [('khoa', 'gia_tri', 'nguon'), ('nhom', '2IVT-MHI', 'anh Trung 17/12/2026'),
           ('ten_dong_EN', '2IVT-MHI - TWIN-PUMP BOOSTER SET WITH FREQUENCY INVERTER', 'anh Trung 17/12/2026'),
-          ('hang_co', 'PEROTAC', 'anh Trung 17/12/2026'), ('tan_so', '50 Hz', 'MHI'), ('so_cuc', 'KHÔNG GHI', 'MHI không ghi'),
+          ('hang_co', 'PEROTAC,REDPUMP,AQUARIS', 'anh Trung 17/12/2026: "cho a cả redpump và aquaris"'), ('tan_so', '50 Hz', 'MHI'), ('so_cuc', 'KHÔNG GHI', 'MHI không ghi'),
           ('toc_do_vg_ph', 'KHÔNG GHI', 'MHI không ghi'),
           ('dieu_kien', 'Approved fluids Clean water · Fluid temperature 0–90 °C · Max. suction lift 8 m · Max. pressure 10 bar · Protection class IP54', 'DU_LIEU/MHI.xlsx'),
           ('dien_ap_1pha', '1~ 220–240 V (mã đuôi M)', 'anh Trung 17/12/2026; bảng giá tối thiểu v8 (2IVT-xxxM)'),
@@ -58,20 +58,21 @@ for code, step in SETS:
     m = 'MHI-' + code; r = MD[m]; k = kv(r[11]); hmax, qmax = float(k['Hmax'].split()[0]), float(k['Qmax'].split()[0])
     qd, hd = QR[m][0]; Q, Hh = CUR[m]; i = np.argsort(Q); Q, Hh = Q[i], Hh[i]
     off = float(np.interp(0, Q, Hh)) - hmax
-    f = lambda q: round(float(np.interp(q, Q, Hh)) - off, 1)
+    f = lambda q: round(float(np.interp(q, Q, Hh)) - off, 2)   # lưu 2 số lẻ cho đường trơn; bảng in làm tròn 0,1
     assert abs(qmax - Q.max()) < 0.05, (m, qmax, Q.max())
     assert abs(f(qd) - hd) <= 0.1, (m, f(qd), hd)
     q1 = [float(x) for x in np.arange(0, qmax + 1e-9, step)]
     if q1[-1] != qmax: q1.append(qmax)
     one = [(q, hmax if q == 0 else f(q)) for q in q1]
-    one = [(q, hd) if abs(q - qd) < 1e-9 else (q, h) for q, h in one]   # điểm định mức đúng số đã duyệt
+    assert abs(round(f(qd), 1) - hd) < 1e-9, (m, f(qd), hd)          # điểm định mức làm tròn 0,1 = số đã duyệt
     two = [(2 * q, h) for q, h in one]
     if qmax not in [q for q, _ in two]: two.append((qmax, f(qmax / 2))); two.sort()
     for lab, pts, src in [('1 pump', one, 'suy ra: đường bơm đơn đã duyệt'), ('2 pumps', two, 'suy ra: đường bơm đơn đã duyệt ×2 lưu lượng')]:
         name = f'2IVT-{code} {lab}'
-        mo.append(('PEROTAC', None, name, r[3], None, None, None, None, '380–415 V', r[9], r[10],
-                   f'2 × {m}; Hmax {hmax:g} m; định mức 1 bơm {qd:g} m³/h @ {hd:g} m; Qmax 1 bơm {qmax:g}, 2 bơm {2*qmax:g} m³/h; áp cài đặt {PS["IVT-MHI"+code][4]:g} bar (theo IVT-MHI{code})', 'anh Trung 17/12/2026 — số suy ra', None))
-        for q, h in pts: qh.append(('PEROTAC', name, q, h, src))
+        for HG in ('PEROTAC', 'REDPUMP', 'AQUARIS'):
+          mo.append((HG, None, name, r[3], None, None, None, None, '380–415 V', r[9], r[10],
+                   f'2 × {m}; Hmax {hmax:g} m; định mức 1 bơm {qd:g} m³/h @ {hd:g} m; Qmax 1 bơm {qmax:g}, 2 bơm {2*qmax:g} m³/h; áp cài đặt {PS["IVT-MHI"+code][4]:g} bar (theo IVT-MHI{code})', 'anh Trung 17/12/2026 — số suy ra (3 hãng cùng số MHI, DU_LIEU/MHI.xlsx)', None))
+          for q, h in pts: qh.append((HG, name, q, h, src))
     sv.append((f'2IVT-{code}T', f'2IVT-{code}M', f'MHI-{code}Q', f'2 × {m}', r[3], hmax, qd, hd, qmax, 2 * qmax, r[9], r[10], PS['IVT-MHI' + code][4], round(off, 3)))
     print(code, 'lệch dịch %.3f m' % off, '1 bơm', one, '\n     2 bơm', two)
 wb.save(W + '/2IVT-MHI.xlsx')
