@@ -1,5 +1,5 @@
 {
-  "sealed_utc": "2026-12-16T01:05:30.418096+00:00",
+  "sealed_utc": "2026-12-17T01:31:17.974644+00:00",
   "files": [
     {
       "relative_path": "README.md",
@@ -13,8 +13,8 @@
     },
     {
       "relative_path": "AGENTS.md",
-      "sha256": "0b80cc05b4a30c89e8a4a93a760190284ea1e4ab10e748797ae21b95f04d72ac",
-      "bytes": 4717
+      "sha256": "a36b06b0df5f3f92f342365c31ba6c737d21a12e32d633a8bc3540434ce1bda8",
+      "bytes": 5132
     },
     {
       "relative_path": "CLAUDE.md",
@@ -268,8 +268,8 @@
     },
     {
       "relative_path": "rules/QUY_TAC_HIEN_HANH.md",
-      "sha256": "f7ef0dd1bc2dd99f6652570a3d54659b9d1862e6adcea21953ebb2d297a6c9e4",
-      "bytes": 21086
+      "sha256": "03e1439fac3df18e1820a124e11c2a46da678d2e35fd951c8bb0e4dbc1c5c284",
+      "bytes": 21727
     },
     {
       "relative_path": "rules/HO_SO_HANG.md",

@@ -1,6 +1,6 @@
 # QUY TẮC HIỆN HÀNH — dự án Sửa catalogue
 
-Phiên bản 2026.12.16 (gộp ngày 13/10/2026 theo QĐ 147–149; thêm 4.14–4.15 theo QĐ 158 ngày 23/10/2026; 14/11/2026 gộp QĐ 159–183: 4.16–4.18, ngoại lệ ở mục 1, 3, 4.9, 5, 6; 16/12/2026 gộp QĐ 184–201: điều chung vào mục 3 (QĐ 188, 189), 4.16 (QĐ 192, 196), 8.6 và 8.11 (QĐ 201) — các QĐ còn lại trong 184–200 là lệnh riêng một catalogue (tra khi cần: `tools/ghi_so.py qd-xem <số>`), không cần đọc khi làm việc khác). Đây là tệp quy tắc DUY NHẤT đang áp dụng.
+Phiên bản 2026.12.17 (17/12/2026 thêm 8.13 theo QĐ 202; gộp ngày 13/10/2026 theo QĐ 147–149; thêm 4.14–4.15 theo QĐ 158 ngày 23/10/2026; 14/11/2026 gộp QĐ 159–183: 4.16–4.18, ngoại lệ ở mục 1, 3, 4.9, 5, 6; 16/12/2026 gộp QĐ 184–201: điều chung vào mục 3 (QĐ 188, 189), 4.16 (QĐ 192, 196), 8.6 và 8.11 (QĐ 201) — các QĐ còn lại trong 184–200 là lệnh riêng một catalogue (tra khi cần: `tools/ghi_so.py qd-xem <số>`), không cần đọc khi làm việc khác). Đây là tệp quy tắc DUY NHẤT đang áp dụng.
 Thứ tự đọc đầu phiên: **tệp này → rules/HO_SO_HANG.md → rules/CHUAN_TRINH_BAY.md → claude/TRANG_THAI_CLAUDE.md**.
 Ưu tiên khi lệch: lời anh Trung mới nhất (đúng phạm vi anh nói) > tệp này > mọi tệp cũ (rules/QUY_TAC_CUNG_HIEN_HANH.md, rules/QUY_TAC_ANH_TRUNG.md, procedures/, knowledge/, archive/).
 
@@ -124,6 +124,7 @@ Danh sách đổi mã đầy đủ ngày 09/10 (dùng cho dự án web): claude/
 10. PDF chỉ để đăng web và gửi Zalo: RGB, không kiểm bản in (QĐ 2, 149).
 11. Nháp để ngoài kho; mỗi phiên một việc; cuối phiên ghi đè mục 4 của claude/TRANG_THAI_CLAUDE.md và ghi bàn giao ngắn.
 12. Không xoá tệp: tệp bỏ thì `mv` sang archive/ và ghi archive/DA_CHUYEN_<ngày>.csv. Không bao giờ dọn rules/, DU_LIEU/, KHO_ANH/, templates/, CATALOG SUA/ (QĐ 149; rules/LOI_DA_GAP.md).
+13. **Tự sửa, tự cải tiến (QUY TẮC CỨNG, QĐ 202):** khi làm thấy chỗ không phù hợp hoặc đi ngược mục đích yêu cầu của anh thì, trong phạm vi việc được giao, tự sửa và cải tiến kho (quy tắc, công cụ, mẫu dựng, quy trình) — không hỏi; ghi sổ (QĐ/LOI_DA_GAP) và báo gọn trong báo cáo cuối. Giới hạn giữ nguyên: không tự bịa thông số hãng; không đổi số liệu gốc (DU_LIEU, bản đã duyệt, nguồn của anh) khi không có nguồn; xoá, giá, nhận bản chính vẫn theo quy trình ở trên.
 
 ## 9. Cách cập nhật quy tắc về sau
 

@@ -3,9 +3,11 @@ name: sua-catalogue
 description: Dùng cho MỌI việc dự án Sửa catalogue bơm công ty Trung Kiên (PEROTAC, REDPUMP, AQUARIS) - nhận lệnh mẫu 6 ô, sửa/tạo catalogue theo hồ sơ hãng, vẽ đường Q-H, kiểm tự động, nghiệm thu, nhận bản chính, ghi quyết định.
 ---
 
-# Sửa catalogue — skill dự án (bản 2026.12.16, QĐ 201)
+# Sửa catalogue — skill dự án (bản 2026.12.17, QĐ 202)
 
 Skill này chỉ giữ CÁCH LÀM và lệnh. Quy tắc nội dung (số liệu, đường, bảng, chữ, ảnh, tệp, chữ cấm) ở `rules/` — không chép lại ở đây; tệp thật trong kho thắng skill khi lệch. Trả lời tiếng Việt, ngắn, kết luận trước; chữ tiếng Anh phải dịch. Không đoán số: thiếu thì ghi CHƯA THỂ XÁC MINH và hỏi. Duyệt cuối là của anh Trung.
+
+**Quy tắc cứng (QĐ 202):** thấy chỗ không phù hợp hoặc đi ngược mục đích yêu cầu của anh thì, trong phạm vi việc, tự sửa và cải tiến kho (quy tắc, công cụ, mẫu, quy trình), ghi sổ, báo gọn ở báo cáo cuối; không bịa thông số hãng, không đổi số liệu gốc khi không có nguồn.
 
 ## 0. Kho, đầu phiên
 
