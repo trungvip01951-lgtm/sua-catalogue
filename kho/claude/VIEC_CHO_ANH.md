@@ -62,6 +62,7 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 | D18 | REDPUMP 4 tệp "… CM 40-200-7.5 2 / SFM6-22-0.75F 3 / SSM-250F 2 / PR2506 2.pdf" (14/12, QĐ 196–198) | claude_redpump_le_20261214 | duyệt |
 | D19 | PEROTAC - Bơm trục ngang 2CDX200-50 5.5kW 2.pdf (14/12, QĐ 199–200) | claude_2cdx_perotac_20261214 | duyệt; H tại 16 m³/h = 49.8 m SUY RA |
 | D20 | REDPUMP - Bơm cắt rác WCD 1.pdf (29/11, QĐ 193) | claude_wcd_redpump_20261129 | chốt phạm vi: chỉ tệp riêng hay thay bản chính + DU_LIEU + quy tắc WC/WCD (QĐ 12) |
+| D21 | PEROTAC - Cụm tăng áp biến tần 2IVT-MHI (UNG VIEN 01).pdf (17/12) | claude_2ivt_20261217 | duyệt bản 4 trang; tệp 4 trang gốc trên máy anh không có trong kho; thay MHI-Q UV07? |
 
 ## E. Việc anh giao chưa làm vì chờ anh trả lời
 
