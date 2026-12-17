@@ -44,7 +44,7 @@ FEATURES = ['Two MHI horizontal multi-stage stainless steel pumps on a common ba
             'Pressure tank, pressure gauge and pressure sensor on the discharge manifold']
 APPS = ['Water supply and pressure boosting', 'Apartment buildings, hotels and offices',
         'Air-conditioning and industrial circulation systems', 'Washing and sprinkler systems']
-OPER = [('Approved fluids', 'Clean water'), ('Fluid temperature', '0–90 °C'), ('Max. suction lift', '8 m'),
+OPER = [('Approved fluids', 'Clean water'), ('Fluid temperature', '0–100 °C'), ('Max. suction lift', '8 m'),
         ('Max. pressure', '10 bar'), ('Protection class', 'IP54'), ('Power supply', f'{V3} (T) / {V1} (M), 50 Hz'),
         ('Number of pumps', '2 (alternating or parallel)')]
 MATS = [('Casing', 'AISI 304 stainless steel'), ('Impeller', 'AISI 304 stainless steel'), ('Shaft', 'AISI 304 stainless steel'),
@@ -275,7 +275,7 @@ def redpump(LOGO, PH):
         pg.t(24, y, l, 9.5, False, LIGHT); y += 13
     y += 16; y = head(pg, 24, y, 'MAIN DATA', COL - 52, WHITE) + 2
     for a, b in [('Pumps', '2 × MHI'), ('Power P2', '2 × ' + range_txt(P2, 'kW')), ('Max. head', range_txt(HM, 'm')),
-                 ('Max. flow, 2 pumps', range_txt(Q2, 'm³/h')), ('Max. pressure', '10 bar'), ('Fluid temperature', '0–90 °C'),
+                 ('Max. flow, 2 pumps', range_txt(Q2, 'm³/h')), ('Max. pressure', '10 bar'), ('Fluid temperature', '0–100 °C'),
                  ('Protection class', 'IP54'), ('Power supply T', V3), ('Power supply M', V1)]:
         pg.t(24, y, a, 8, True, LIGHT); pg.t(COL - 28, y, b, 9, True, WHITE, 'r'); y += 16
     y += 14; y = head(pg, 24, y, 'MODEL CODE', COL - 52, WHITE) + 4

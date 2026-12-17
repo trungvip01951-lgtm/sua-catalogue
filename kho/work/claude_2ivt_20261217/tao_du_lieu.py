@@ -45,7 +45,7 @@ for r in [('khoa', 'gia_tri', 'nguon'), ('nhom', '2IVT-MHI', 'anh Trung 17/12/20
           ('ten_dong_EN', '2IVT-MHI - TWIN-PUMP BOOSTER SET WITH FREQUENCY INVERTER', 'anh Trung 17/12/2026'),
           ('hang_co', 'PEROTAC,REDPUMP,AQUARIS', 'anh Trung 17/12/2026: "cho a cả redpump và aquaris"'), ('tan_so', '50 Hz', 'MHI'), ('so_cuc', 'KHÔNG GHI', 'MHI không ghi'),
           ('toc_do_vg_ph', 'KHÔNG GHI', 'MHI không ghi'),
-          ('dieu_kien', 'Approved fluids Clean water · Fluid temperature 0–90 °C · Max. suction lift 8 m · Max. pressure 10 bar · Protection class IP54', 'DU_LIEU/MHI.xlsx'),
+          ('dieu_kien', 'Approved fluids Clean water · Fluid temperature 0–100 °C · Max. suction lift 8 m · Max. pressure 10 bar · Protection class IP54', 'DU_LIEU/MHI.xlsx'),
           ('dien_ap_1pha', '1~ 220–240 V (mã đuôi M)', 'anh Trung 17/12/2026; bảng giá tối thiểu v8 (2IVT-xxxM)'),
           ('dien_ap_3pha', '3~ 380–415 V (mã đuôi T)', 'anh Trung 17/12/2026'),
           ('ghi_chu', f'Số SUY RA: đường 1 bơm lấy mẫu từ PEROTAC - Bơm trục ngang MHI.pdf tr.2 (đã duyệt, mã kiểm {SHA}), dịch nhẹ để H(0)=Hmax; Hmax, định mức, Qmax, DN theo DU_LIEU/MHI.xlsx; 2 bơm song song: Q×2 tại cùng H; bản M thủy lực giống bản T.', 'tự tính')]:

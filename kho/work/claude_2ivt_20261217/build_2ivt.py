@@ -32,7 +32,7 @@ FEATURES = ['Two MHI horizontal multi-stage stainless steel pumps on a common ba
             'Pressure tank, pressure gauge and pressure sensor on the discharge manifold']
 APPS = ['Water supply and pressure boosting', 'Apartment buildings, hotels and offices',
         'Air-conditioning and industrial circulation systems', 'Washing and sprinkler systems']
-OPER = [('Approved fluids', 'Clean water'), ('Fluid temperature', '0–90 °C'), ('Max. suction lift', '8 m'),
+OPER = [('Approved fluids', 'Clean water'), ('Fluid temperature', '0–100 °C'), ('Max. suction lift', '8 m'),
         ('Max. pressure', '10 bar'), ('Protection class', 'IP54'), ('Power supply', f'{V3} (T) / {V1} (M), 50 Hz'),
         ('Number of pumps', '2 (alternating or parallel)')]
 MATS = [('Casing', 'AISI 304 stainless steel'), ('Impeller', 'AISI 304 stainless steel'), ('Shaft', 'AISI 304 stainless steel'),

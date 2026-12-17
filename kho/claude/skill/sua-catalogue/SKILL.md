@@ -70,6 +70,8 @@ Tách nền bằng `rembg` isnet-general-use (tốt); SAM theo điểm làm mấ
 
 `python tools/nhan_ban_chinh.py --ung-vien <pdf> --dich "<HÃNG>/<HÃNG> - <tên dòng>.pdf" --ly-do "<câu>" [--thu]`: sao lưu bản cũ sang `history/`, chép đúng byte, đọc lại mã kiểm, cập nhật DANH SACH.txt và sổ TIEN DO. Chạy `--thu` trước.
 
+Tệp xuất cho anh (gửi tải về, /mnt/project-files, tên trong work/): đúng tên "HÃNG - Tên dòng.pdf", nhiều bản thêm " 1", " 2"; không bao giờ ghi "(UNG VIEN 0x)"/"ứng viên" (QĐ 163, 208).
+
 ## 8. Quyết định mới và cập nhật quy tắc
 
 `ghi_so.py qd …` (nguyên văn) → QĐ là điều CHUNG thì cùng lượt sửa QUY_TAC_HIEN_HANH / HO_SO_HANG (.md + .json) / CHUAN_TRINH_BAY; QĐ chỉ cho một catalogue thì không gộp (QUY_TAC 9.2) → lỗi mới: dòng `LOI_DA_GAP.md` + phép kiểm trong `kiem_catalogue.py` (chạy `tools/test_cong_cu_moi.py`) → `ghi_so.py dong … --niem-phong "<lý do>"` (health phải "changed": []) → sửa skill này ở `claude/skill/sua-catalogue/SKILL.md` nếu chạm tới → báo anh một dòng.

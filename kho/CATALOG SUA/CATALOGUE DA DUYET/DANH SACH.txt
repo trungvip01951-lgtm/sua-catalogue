@@ -1,11 +1,11 @@
-CATALOGUE ĐÃ DUYỆT — cập nhật 17/12/2026 09:21 UTC (nhan_ban_chinh.py: AQUARIS - Cụm tăng áp biến tần 2IVT-MHI.pdf)
+CATALOGUE ĐÃ DUYỆT — cập nhật 17/12/2026 09:51 UTC (nhan_ban_chinh.py: AQUARIS - Bơm trục ngang MHI.pdf)
 Mỗi hãng một thư mục con. Tệp ở đây là bản sao đúng từng byte của bản anh Trung đã duyệt. Bản bị thay được sao lưu sang history/<UTC>_<tên>/ bằng tools/nhan_ban_chinh.py (không xoá). Mã kiểm = 12 ký tự đầu SHA-256.
 
 AQUARIS
   - AQUARIS - Bơm định lượng JLM-JBB.pdf  |  mã kiểm 4f1ebc262e3a  |  0.5 MB  |  Bản 09/10: JBB201/7, JBB321/6 = 0.25 kW (anh chốt 09/10).  Đã duyệt.
   - AQUARIS - Bơm trục ngang DWO (bản 2 trang).pdf  |  mã kiểm 105d3981a7dd  |  0.3 MB  |  Bản 08/10. 7 cỡ; bản 2 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
   - AQUARIS - Bơm trục ngang DWO (bản 1 trang).pdf  |  mã kiểm 78c31d04d5b6  |  0.3 MB  |  Bản 08/10. 7 cỡ; bản gọn 1 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
-  - AQUARIS - Bơm trục ngang MHI.pdf  |  mã kiểm 653f20fae4bb  |  0.3 MB  |  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
+  - AQUARIS - Bơm trục ngang MHI.pdf  |  mã kiểm cacf899078f9  |  0.3 MB  |  QĐ 207 (nhiệt độ 0–100 °C): bản nén phông nhỏ gọn thay bản 09:51.  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
   - AQUARIS - Bơm trục ngang CM.pdf  |  mã kiểm 24ef59e17cb7  |  0.6 MB  |  Bản 09/10 (lượt 20: thêm CM32-160/3, 32-250/9.2, 40-250/9.2, 40-250/18.5, 80-250/37, 80-250/45 số PEROTAC; dải 40-250 số PEROTAC; 72 model, 12 trang).  Bản 08/10. 66 model (bỏ CM 32-125/0.7 và /1.1 theo anh), chỉ 3 pha; IP55, 120 °C theo anh chốt 08/10. Đã là bản chính trong BẢN MỚI 03-10.
   - AQUARIS - Bơm trục ngang 3M.pdf  |  mã kiểm 26d21ab75962  |  0.6 MB  |  Bản 08/10. 35 model, chỉ 3 pha; ô trống giữa dãy đã điền theo đường. Đã là bản chính trong BẢN MỚI 03-10.
   - AQUARIS - Bơm chìm nước thải SS.pdf  |  mã kiểm 5a77a1e84133  |  0.2 MB  |  Bản 08/10. 10 mã 3 pha + 10 mã 1 pha có phao; có dòng phớt cơ khí đặc biệt theo yêu cầu. Đã là bản chính trong BẢN MỚI 03-10.
@@ -22,12 +22,12 @@ AQUARIS
   - AQUARIS - Máy khuấy chìm 4MIX.pdf  |  mã kiểm e41ae95ea30b  |  0.3 MB  |  Bản 08/10. Toàn thân inox SUS304. Lượt 15: cáp "UL STOW".
   - AQUARIS - Bơm cắt rác WC.pdf  |  mã kiểm dad9fa2667cd  |  0.6 MB  |  QĐ 190 (16/11/2026): thêm mã 200WC350-22-37 vào trang 200WC.  Bản 09/10: thêm 100WC100-40-18.5 (18,5 kW); 100WC100-50-22 Q240 = 8 m.  Bản 08/10. Họng 250 theo số anh chốt 07/10 (1100 m³/h; 17/20/24 m). Lượt 16: xoá tem trên nắp động cơ tr.4–5. Đã là bản chính trong BẢN MỚI 03-10.
   - AQUARIS - Bơm trục ngang 2CDX.pdf  |  mã kiểm 9537165202cc  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
-  - AQUARIS - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 19a9a0c972de  |  0.6 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
+  - AQUARIS - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 39ce19de8ef9  |  0.6 MB  |  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
 
 PEROTAC
   - PEROTAC - Bơm trục ngang DWO (bản 2 trang).pdf  |  mã kiểm 5cb08ed9a2e5  |  0.2 MB  |  Bản 08/10. 7 cỡ; bản 2 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
   - PEROTAC - Bơm trục ngang DWO (bản 1 trang).pdf  |  mã kiểm 7649b56d2d49  |  0.2 MB  |  Bản 08/10. 7 cỡ; bản gọn 1 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
-  - PEROTAC - Bơm trục ngang MHI.pdf  |  mã kiểm 81e072ac170d  |  0.3 MB  |  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
+  - PEROTAC - Bơm trục ngang MHI.pdf  |  mã kiểm 6e7f8c303ca6  |  0.3 MB  |  QĐ 207 (nhiệt độ 0–100 °C): bản nén phông nhỏ gọn thay bản 09:51.  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
   - PEROTAC - Bơm trục ngang CM.pdf  |  mã kiểm 464491a7b94b  |  0.6 MB  |  Bản 08/10. 87 model, chỉ 3 pha; trục AISI 316; ô trống giữa dãy đã điền theo đường; có trang cấu tạo và kích thước. Đã là bản chính trong BẢN MỚI 03-10.
   - PEROTAC - Bơm trục ngang 3M.pdf  |  mã kiểm 6ff13790c663  |  0.6 MB  |  Bản 08/10. 35 model, chỉ 3 pha; ô trống giữa dãy đã điền theo đường. Đã là bản chính trong BẢN MỚI 03-10.
   - PEROTAC - Bơm chìm nước thải SS.pdf  |  mã kiểm b617cdf9d4e7  |  0.2 MB  |  Bản 08/10 (lượt 18: 3 ảnh đại diện mới theo dải công suất, không ghi chú dưới ảnh). 10 mã 3 pha + 10 mã 1 pha có phao; SS-1500 Q36 = 4,2 (anh duyệt); có dòng phớt cơ khí đặc biệt theo yêu cầu. Đã là bản chính trong BẢN MỚI 03-10.
@@ -46,12 +46,12 @@ PEROTAC
   - PEROTAC - Bơm trục ngang 2CDX.pdf  |  mã kiểm 5ab141cdf63d  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
   - PEROTAC - Bơm chìm nước thải FC.pdf  |  mã kiểm bfdebd99876b  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
   - PEROTAC - Bơm chìm nước thải FC inox.pdf  |  mã kiểm b3e1bb621dda  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
-  - PEROTAC - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 77fa032bf188  |  0.5 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
+  - PEROTAC - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 4cf2681f89c0  |  0.5 MB  |  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
 
 REDPUMP
   - REDPUMP - Bơm trục ngang DWO (bản 2 trang).pdf  |  mã kiểm 997f4f324b30  |  0.3 MB  |  Bản 08/10. 7 cỡ; bản 2 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
   - REDPUMP - Bơm trục ngang DWO (bản 1 trang).pdf  |  mã kiểm 146572b527f2  |  0.3 MB  |  Bản 08/10. 7 cỡ; bản gọn 1 trang. Anh tự chọn một trong hai bản. Đã là bản chính trong BẢN MỚI 03-10.
-  - REDPUMP - Bơm trục ngang MHI.pdf  |  mã kiểm b24fa9b9ef52  |  0.3 MB  |  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
+  - REDPUMP - Bơm trục ngang MHI.pdf  |  mã kiểm 4d562f2bbb72  |  0.3 MB  |  QĐ 207 (nhiệt độ 0–100 °C): bản nén phông nhỏ gọn thay bản 09:51.  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  Catalogue MỚI (08/10): bơm đa tầng trục ngang MHI (17 model) và cụm biến tần IVT-MHI (14 mã). Đường Q–H vẽ theo bảng. Chưa đưa vào BẢN MỚI 03-10.
   - REDPUMP - Bơm trục ngang CM.pdf  |  mã kiểm 606898d554f5  |  0.2 MB  |  Bản 08/10. 87 model, chỉ 3 pha. Đã là bản chính trong BẢN MỚI 03-10.
   - REDPUMP - Bơm trục ngang 3M.pdf  |  mã kiểm d0886dfa9fbe  |  0.4 MB  |  Bản 08/10. 35 model, chỉ 3 pha; ô trống giữa dãy đã điền theo đường; không hình cấu tạo (anh chốt). Đã là bản chính trong BẢN MỚI 03-10.
   - REDPUMP - Bơm chìm nước thải SS.pdf  |  mã kiểm 5e931a0a7f50  |  0.2 MB  |  Bản 08/10. 10 mã 3 pha + 10 mã 1 pha có phao; có dòng phớt cơ khí đặc biệt theo yêu cầu. Đã là bản chính trong BẢN MỚI 03-10.
@@ -70,4 +70,4 @@ REDPUMP
   - REDPUMP - Bơm trục ngang 2CDX.pdf  |  mã kiểm 9f9cc7a3af04  |  0.1 MB  |  Bản 08/10. Catalogue MỚI (08/10): bơm hai tầng cánh 2CDX, 11 model, 2CDX… 3 pha và 2CDXM… 1 pha (2CDX200/50 chỉ 3 pha). Chưa đưa vào BẢN MỚI 03-10. 08/10 lượt 17: bỏ khối lượng.
   - REDPUMP - Bơm chìm nước thải FC.pdf  |  mã kiểm 50c62091820f  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
   - REDPUMP - Bơm chìm nước thải FC inox.pdf  |  mã kiểm 65a7a53537a4  |  0.7 MB  |  Bản 09/10: catalogue MỚI từ AQUARIS FS (bơm inox), mã FS → FC, số giữ nguyên AQUARIS, A4 dọc. Chưa có trong BẢN MỚI 03-10.
-  - REDPUMP - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 3932fe71c617  |  0.6 MB  |  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.
+  - REDPUMP - Cụm tăng áp biến tần 2IVT-MHI.pdf  |  mã kiểm 4a09883a9da8  |  0.6 MB  |  anh Trung 17/12/2026: nhiệt độ chất lỏng 0–100 °C (không phải 90), QĐ 207.  anh duyệt 17/12/2026 ("Duyệt cả 3"), QĐ 206.

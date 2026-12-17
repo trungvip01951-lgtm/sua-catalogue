@@ -26,3 +26,7 @@ Dựng lại: python tao_du_lieu.py <kho> <thư mục>; ve_duong_cong.py (chart_
 - AQUARIS: phông Lato làm chữ "-" đọc ra U+2010 (tìm "2IVT-405T" trong PDF không thấy) → sua_tounicode() đổi đích ToUnicode về "-"/dấu cách, chữ hiển thị không đổi.
 - Kiểm: kiem_catalogue --bo3: mục 9 khác giao diện ĐẠT (trùng nét biểu đồ 0.39 / 0.15 / 0.13 < 0.6); PEROTAC ĐẠT 7·CTXM 2; REDPUMP ĐẠT 6·CHƯA ĐẠT 1 (mục 4 "gãy góc 41° đầu đường" ở đường 2IVT-405 2 bơm trên biểu đồ chọn bơm tr.2: đã phóng to xem, đường trơn — trục Q của REDPUMP tới 80 nên đoạn đầu dốc nhanh, bộ kiểm báo nhầm); AQUARIS ĐẠT 6·CHƯA ĐẠT 1 (mục 4: bộ kiểm không gán được tên đường kiểu số khoanh tròn nên so nhầm trang; chạy riêng mục 4 không kèm số liệu: hình dạng ĐẠT). kiem_so.py: 3/3 bản ĐẠT (8 mã ở tr.1–2, số bảng anh ở tr.2, 62 ô Q–H tr.3–4).
 - Dựng lại cả 3: bash dung_tat_ca.sh <gốc kho> (AQ_TONG="527 312").
+
+## Lần 3 — 17/12/2026 (QĐ 207, 208)
+- Nhiệt độ chất lỏng "0–90 °C" → "0–100 °C" (anh Trung): 3 bản 2IVT-MHI tr.1 (PEROTAC 1 ô, REDPUMP 2 ô, AQUARIS 1 ô) dựng lại; so chữ và ảnh với bản trước: chỉ ô nhiệt độ đổi; kiem_so 3/3 ĐẠT (62 ô Q–H). Cùng lượt sửa 3 bản "Bơm trục ngang MHI" đã duyệt (work/claude_mhi_nhietdo_20261217) và DU_LIEU/MHI.xlsx THONG_TIN B8.
+- Tên tệp bỏ "(UNG VIEN 01)" (QĐ 163/208); bản cũ chuyển vào archive_ungvien/.

@@ -6,7 +6,7 @@ mk(){ $PY -B -X utf8 $K/tools/ve_duong_cong.py --du-lieu 2IVT-MHI.xlsx --hang $1
 ALL="2IVT-405 2 pumps,2IVT-803 2 pumps,2IVT-804 2 pumps,2IVT-1604 2 pumps"
 for c in 405 803 804 1604; do M="2IVT-$c 1 pump,2IVT-$c 2 pumps"; mk PEROTAC chart_$c.pdf "$M" 380 300; mk REDPUMP RP/chart_$c.pdf "$M" 306 270; mk AQUARIS AQ/chart_$c.pdf "$M" 527 215; done
 mk PEROTAC chart_tong.pdf "${ALL//2 pumps/1 pump}" 470 280; mk REDPUMP RP/chart_tong.pdf "$ALL" 420 260; mk AQUARIS AQ/chart_tong.pdf "$ALL" ${AQ_TONG:-527 290}
-S=" - Cụm tăng áp biến tần 2IVT-MHI (UNG VIEN 01).pdf"
+S=" - Cụm tăng áp biến tần 2IVT-MHI.pdf"
 $PY -B -X utf8 build_2ivt.py $K $PWD "PEROTAC$S"
 for H in REDPUMP AQUARIS; do $PY -B -X utf8 build_hang.py $K $PWD $H "$H$S"; done
 echo DỰNG XONG

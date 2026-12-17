@@ -5,7 +5,7 @@ DN = {'405': ('32', '25'), '803': ('40', '32'), '804': ('40', '32'), '1604': ('5
 wb = openpyxl.load_workbook('2IVT-MHI.xlsx', data_only=True); QH = {}
 for r in wb['QH'].iter_rows(min_row=2, values_only=True):
     if r[0] == 'PEROTAC': QH.setdefault(r[1], {})[r[2]] = r[3]
-S = ' - Cụm tăng áp biến tần 2IVT-MHI (UNG VIEN 01).pdf'
+S = ' - Cụm tăng áp biến tần 2IVT-MHI.pdf'
 for H in ('PEROTAC', 'REDPUMP', 'AQUARIS'):
     d = pymupdf.open(H + S); T = [p.get_text() for p in d]; loi = []
     codes = [f'2IVT-{c}{v}' for c in ANH for v in 'TM']
