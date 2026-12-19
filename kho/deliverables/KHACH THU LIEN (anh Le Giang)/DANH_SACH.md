@@ -18,3 +18,4 @@ Ghi chú tệp 1: 2 điểm làm việc 45 m³/h – 25 m (đánh dấu đỏ) v
 ## Còn thiếu
 - Các catalogue đã gửi Thu Liên TRƯỚC 19/12/2026: CHƯA CÓ — thư mục trên máy anh phiên đám mây không mở được, anh chưa tải tệp lên. Khi anh gửi tệp: thêm vào đây; trùng tên thì bản cũ chuyển vào "ban cu/", không xoá, không ghi đè.
 - 19/12/2026 10:44 anh chọn "Cách 2": thêm thư mục máy anh `C:\Users\H2\Desktop\catalogue đã chế\lê giang` vào Remote Control máy "trung"; khi phiên trên máy mở được thì chép thêm mọi bản trong thư mục này vào đó (QUY_TAC 8.14, QĐ 211). CHƯA chép.
+- 19/12/2026 (phiên session_015amJfk): anh giao lại cùng lệnh. Kiểm lại: phiên KHÔNG có tệp tải lên; Remote Control máy "trung" chỉ có 5 thư mục, đều "không dùng được từ phiên đám mây", không có thư mục "lê giang"; Desktop Commander chạy trong máy ảo đám mây, không phải máy anh. → Vẫn CHƯA lập được danh sách các bản đã gửi trước 19/12/2026; không thêm, không xoá tệp nào.
