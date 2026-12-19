@@ -70,3 +70,5 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 
 12. **AQUARIS WC 6 mã (QĐ 192, work/claude_wc_aquaris_20261126, khoá WC_AQUARIS_6MA còn giữ):** mã 100WC100-15-5.5 có cột áp max 15 m trùng cột áp điểm làm việc — chờ anh trả lời cột áp max.
 
+13. Thu Liên (QĐ 211): anh chưa gửi tệp tổng hợp các catalogue đã gửi Thu Liên trước 19/12 (tin 19/12 chưa kèm tệp); thư mục 'lê giang' trên máy trung chưa vào Remote Control — anh chạy 'claude remote-control' trong thư mục đó rồi nhắn 'xong'.
+

@@ -125,6 +125,7 @@ Danh sách đổi mã đầy đủ ngày 09/10 (dùng cho dự án web): claude/
 11. Nháp để ngoài kho; mỗi phiên một việc; cuối phiên ghi đè mục 4 của claude/TRANG_THAI_CLAUDE.md và ghi bàn giao ngắn.
 12. Không xoá tệp: tệp bỏ thì `mv` sang archive/ và ghi archive/DA_CHUYEN_<ngày>.csv. Không bao giờ dọn rules/, DU_LIEU/, KHO_ANH/, templates/, CATALOG SUA/ (QĐ 149; rules/LOI_DA_GAP.md).
 13. **Tự sửa, tự cải tiến (QUY TẮC CỨNG, QĐ 202):** khi làm thấy chỗ không phù hợp hoặc đi ngược mục đích yêu cầu của anh thì, trong phạm vi việc được giao, tự sửa và cải tiến kho (quy tắc, công cụ, mẫu dựng, quy trình) — không hỏi; ghi sổ (QĐ/LOI_DA_GAP) và báo gọn trong báo cáo cuối. Giới hạn giữ nguyên: không tự bịa thông số hãng; không đổi số liệu gốc (DU_LIEU, bản đã duyệt, nguồn của anh) khi không có nguồn; xoá, giá, nhận bản chính vẫn theo quy trình ở trên.
+14. **Khách Thu Liên (anh Lê Giang) — kênh sửa-catalogue-thu-liên (QĐ 211, 19/12/2026):** mọi catalogue làm ở kênh này là cho khách Thu Liên. Trước mỗi việc đối chiếu `deliverables/KHACH THU LIEN (anh Le Giang)/DANH_SACH.md`: cùng model mà yêu cầu hoặc số khác bản đã gửi thì BÁO ANH trước khi làm. Mỗi bản gửi Thu Liên: lưu vào thư mục deliverables đó (thêm dòng DANH_SACH.md) và chép thêm vào thư mục máy anh `C:\Users\H2\Desktop\catalogue đã chế\lê giang` (phiên chạy trên máy "trung"; chỉ thêm, trùng tên thì bản cũ chuyển vào thư mục con "ban cu", không xoá, không ghi đè).
 
 ## 9. Cách cập nhật quy tắc về sau
 

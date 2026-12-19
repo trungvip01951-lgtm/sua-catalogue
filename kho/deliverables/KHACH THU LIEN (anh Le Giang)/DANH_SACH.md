@@ -11,9 +11,10 @@ Nơi lưu duy nhất: kho GitHub trungvip01951-lgtm/sua-catalogue, nhánh claude
 
 | # | Tên tệp | Model | Hãng | Ngày sửa | Trang | sha256 (12 ký tự) | Nguồn |
 |---|---|---|---|---|---|---|---|
-| 1 | REDPUMP - Bơm trục ngang CM 40-200-5.5 1.pdf | CM 40-200/5.5 | REDPUMP | 19/12/2026 | 1 | a3105c041a09 | QĐ 209/210; nhánh claude/project-thread-4dtyqb, kho/work/claude_redpump_cm40200_55_20261219/ |
+| 1 | REDPUMP - Bơm trục ngang CM 40-200-5.5 1.pdf | CM 40-200/5.5 | REDPUMP | 19/12/2026 | 1 | a3105c041a09 | QĐ 209/210; kho/work/claude_redpump_cm40200_55_20261219/ |
 
 Ghi chú tệp 1: 2 điểm làm việc 45 m³/h – 25 m (đánh dấu đỏ) và 20 m³/h – 50 m; đường Q-H SUY RA, H max 54,6 m. Anh chọn "Giữ /5.5" (QĐ 210).
 
 ## Còn thiếu
 - Các catalogue đã gửi Thu Liên TRƯỚC 19/12/2026: CHƯA CÓ — thư mục trên máy anh phiên đám mây không mở được, anh chưa tải tệp lên. Khi anh gửi tệp: thêm vào đây; trùng tên thì bản cũ chuyển vào "ban cu/", không xoá, không ghi đè.
+- 19/12/2026 10:44 anh chọn "Cách 2": thêm thư mục máy anh `C:\Users\H2\Desktop\catalogue đã chế\lê giang` vào Remote Control máy "trung"; khi phiên trên máy mở được thì chép thêm mọi bản trong thư mục này vào đó (QUY_TAC 8.14, QĐ 211). CHƯA chép.
