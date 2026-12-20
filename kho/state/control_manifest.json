@@ -1,5 +1,5 @@
 {
-  "sealed_utc": "2026-12-19T10:45:29.068475+00:00",
+  "sealed_utc": "2026-12-20T01:48:19.438164+00:00",
   "files": [
     {
       "relative_path": "README.md",
@@ -268,8 +268,8 @@
     },
     {
       "relative_path": "rules/QUY_TAC_HIEN_HANH.md",
-      "sha256": "d958835133fdcad4279531299065d183728a73601fb0ae23cb37d55de6cdbb54",
-      "bytes": 22414
+      "sha256": "46856ab4e0023f4b6415450f89dd92be178a8487265c5ea8190b123c66a29735",
+      "bytes": 24699
     },
     {
       "relative_path": "rules/HO_SO_HANG.md",
@@ -283,8 +283,8 @@
     },
     {
       "relative_path": "rules/CHUAN_TRINH_BAY.md",
-      "sha256": "99ca15eed374c02a9e20403058491a66aa53e3da4f8f5872a4c8fb5e8edd1cd0",
-      "bytes": 11013
+      "sha256": "4ce5afd97a037aaf7f81f1060c538cc9f4028b8cd38be888aa817012ac2309b5",
+      "bytes": 11527
     },
     {
       "relative_path": "rules/LOI_DA_GAP.md",
@@ -298,8 +298,8 @@
     },
     {
       "relative_path": "tools/ve_duong_cong.py",
-      "sha256": "e05f832164903838c6d0f2d82116d6488f6dbab17950ec9ed6372948d4bb60e0",
-      "bytes": 83228
+      "sha256": "da7853848c84956c6dcf90957dddaa65cfb41ef13d492a0be2f85855494812d2",
+      "bytes": 83344
     },
     {
       "relative_path": "tools/nhan_ban_chinh.py",

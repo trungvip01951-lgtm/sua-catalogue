@@ -77,8 +77,9 @@ Lệnh ngắn vẫn được: "Sửa CM PEROTAC: CM 32-160/2.2 H tại Q 12: 32 
 4. Phiếu kiểm tự động (tools/kiem_catalogue.py, 10 mục) + kết quả kiểm mắt.
 5. Câu hỏi gom một lần, mỗi câu có dẫn chứng cụ thể (model, trang, số) và lựa chọn đánh số 1, 2, 3; câu cũ chưa trả lời gộp vào. Thuật ngữ tiếng Anh phải dịch.
 6. Đường dẫn tệp ứng viên và mã kiểm SHA-256 (12 ký tự đầu).
+7. Bằng chứng từng thông số (QĐ 213): thông số | giá trị | khớp nguồn nào (tệp / trang / dòng) | ĐẠT / CHƯA ĐẠT / CHƯA THỂ XÁC MINH; ô trống vì nguồn thiếu (QUY_TAC_HIEN_HANH 4.19) ghi CHƯA ĐẠT + câu hỏi anh.
 
-## 8. Định nghĩa hoàn thành (chỉ khi đủ cả 8 điều)
+## 8. Định nghĩa hoàn thành (chỉ khi đủ cả 9 điều)
 
 1. Mọi số khớp tệp số liệu gốc; số nghi ngờ thì liệt kê, không tự sửa.
 2. tools/kiem_catalogue.py đạt đủ 10 mục: (1) chữ cấm + có 50 Hz; (2) điện/pha; (3) bảng: Q tăng H giảm, dấu "–" đúng chỗ, thứ tự công suất, số model = số nhãn; (4) đường: lệch ≤ 5%, không điểm uốn, không móc, ≤ 8 đường; (5) chữ không chồng, đủ cỡ; (6) ảnh: ppi, không tràn mép, không đặt chồng 2 lần, không một ảnh cho nhiều cỡ; (7) tương phản; (8) tệp: A4, dung lượng, phông không lặp, RGB, vùng trống; (9) 3 hãng khác giao diện; (10) mã kiểm khớp DANH SACH.txt.
@@ -87,4 +88,5 @@ Lệnh ngắn vẫn được: "Sửa CM PEROTAC: CM 32-160/2.2 H tại Q 12: 32 
 5. 3 bản cùng dòng khác ≥ 5/6 trục; số giống nhau từng ký tự.
 6. Kiểm thẩm mỹ trên PDF thật theo bậc ở QUY_TAC_HIEN_HANH 8.6 (≥ 3 trang, ảnh đại diện mới, hoặc trước khi nhận vào bản đã duyệt: một AI khác kiểm độc lập).
 7. Phiếu QA có hai mục riêng **KHÁC GIAO DIỆN GIỮA CÁC HÃNG** và **ĐƯỜNG CONG ĐỀU**; mỗi yêu cầu ghi ĐẠT / CHƯA ĐẠT / CHƯA THỂ XÁC MINH, kèm tệp, mã kiểm, trang đã xem, người kiểm.
-8. Thiếu dữ liệu thì không đoán, không điền 0 — ghi CHƯA THỂ XÁC MINH và hỏi anh.
+8. Thiếu dữ liệu thì không đoán, không điền 0 — ghi CHƯA THỂ XÁC MINH và hỏi anh; số hãng thiếu để trống, không suy từ đường cong (QUY_TAC_HIEN_HANH 4.19, QĐ 212).
+9. Có bằng chứng từng thông số khớp nguồn nào, ĐẠT / CHƯA ĐẠT (mục 7 điều 7, QĐ 213); chưa đủ bằng chứng = CHƯA XONG.

@@ -31,8 +31,8 @@ Dùng:
   so với chính nó). Dãy (Q,H) giống hệt bản gốc -> chỉ cảnh báo "gợn có sẵn trong số liệu đã duyệt — không chặn";
   điểm đã đổi (hoặc không có bản gốc) mà tạo gợn -> dừng mã 2, trừ khi --chap-nhan-gon.
   Nguồn không có dòng điện A ở model nào -> bỏ cột A (QĐ 152, ghi chú trong cảnh báo).
-  Có A nhưng vài model thiếu -> giữ cột, ô trống + cảnh báo "THIẾU DÒNG ĐIỆN A" (điền số suy ra vào DU_LIEU theo QTH 4.6
-  rồi vẽ lại; công cụ không tự suy, không điền 0).
+  Có A nhưng vài model thiếu -> giữ cột, ô trống + cảnh báo "THIẾU DÒNG ĐIỆN A" (để trống + báo anh theo QTH 4.19 / QĐ 212;
+  chỉ điền số suy ra theo QTH 4.6 khi anh chọn rõ cho bản đó; công cụ không tự suy, không điền 0).
   Mọi cảnh báo / lỗi ghi thêm vào <ra>.canh_bao.txt.
 
 Mã thoát: 0 đạt · 2 dữ liệu sai (Q tăng H giảm không đạt, gợn, thiếu model/điểm) ·
@@ -1313,7 +1313,7 @@ def dung_bang(S, ph, ds, W, canh_bao, bo_cot_a=False):
         thieu = [md['khoa'] for md in ds if md['a1'] is None and md['a3'] is None]
         if thieu:
             canh_bao.append(f'THIẾU DÒNG ĐIỆN A ở {len(thieu)} model ({", ".join(thieu)}) — giữ cột A, ô để trống; '
-                            f'điền số suy ra vào DU_LIEU theo QTH 4.6 (QĐ 73) rồi vẽ lại. (Không tự suy, không điền 0.)')
+                            f'để trống + báo anh (QTH 4.19, QĐ 212); chỉ điền số suy ra theo QTH 4.6 (QĐ 73) khi anh chọn rõ cho bản đó. (Không tự suy, không điền 0.)')
     for md in ds:
         if md['kw'] is None or md['hp'] is None:
             canh_bao.append(f'{md["khoa"]}: thiếu P2 kW/HP — để trống ô.')
