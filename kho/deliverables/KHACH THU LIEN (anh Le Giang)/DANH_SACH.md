@@ -24,6 +24,7 @@ Nơi lưu duy nhất: kho GitHub trungvip01951-lgtm/sua-catalogue, nhánh claude
 | 11 | REDPUMP - Bơm giếng 6SP60 4.pdf | 6SP60 | REDPUMP | 23/11/2026 | 5 | 01e639be2b63 | Máy anh, thư mục "lê giang" (chép 19/12/2026) |
 | 12 | REDPUMP - Bơm tăng áp TKP 1.pdf | TKP | REDPUMP | 03/11/2026 | 1 | fee5ea6c40f4 | Máy anh, thư mục "lê giang" (chép 19/12/2026) |
 | 13 | REDPUMP 6SP30B (1).pdf | 6SP30B | REDPUMP | 19/12/2026 | 2 | eeac4d61cb21 | Máy anh, thư mục "lê giang" (chép 19/12/2026) |
+| 14 | REDPUMP - Bơm trục ngang CM 40-200-7.5 3.pdf | CM 40-200/7.5 | REDPUMP | 21/12/2026 | 1 | e6984b95a912 | Bản 2 (tệp 6) bỏ đánh dấu điểm làm việc, lời anh 21/12/2026; kho/work/claude_redpump_cm40200_75_khongdiem_20261221/ |
 
 Ngày sửa tệp 2–13 = ngày sửa tệp trên máy anh. Tệp 1 trên máy anh trùng byte với bản trong kho (sha256 giống) nên không chép đè, không cần "ban cu".
 

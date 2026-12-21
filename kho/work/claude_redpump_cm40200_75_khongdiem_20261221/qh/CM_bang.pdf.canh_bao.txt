@@ -1,0 +1,3 @@
+ve_duong_cong.py — CM_bang.pdf — REDPUMP — ĐẠT, 1 trang. Phông: Liberation Sans Regular + Liberation Sans Bold (LiberationSans-Regular.ttf, LiberationSans-Bold.ttf; nguồn: /home/user/sua-catalogue/kho/vendor/fonts) — đúng hồ sơ hãng
+- Không model nào có bản 1 pha — bỏ cột "Model 1~".
+- Nguồn không có dòng điện A — bỏ cột A (QĐ 152).
