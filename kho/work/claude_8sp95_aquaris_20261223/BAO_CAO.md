@@ -19,3 +19,9 @@ Bằng chứng từng thông số:
 - KHÔNG nâng số 8SP95-12 lên 140 m: cả tờ rơi gốc và bản đã duyệt ghi 135 m tại 100 m³/h, bên mời thầu đang chấm dựa vào đúng số này. Có đường đặc tính hoặc giấy hãng xác nhận thì sửa ngay.
 - Đã làm: thư hỏi hãng (anh gửi); thay_the/AQUARIS - Bơm giếng 8SP95-14.pdf (63 kW, 157 m tại 100 m³/h, dư 17 m; số hãng tr.34; kiểm tự động 5/5 mục ĐẠT).
 - Quét mọi mã AQUARIS trong DU_LIEU/SP.xlsx: không có mã nào ≤ 55 kW đạt 140 m tại 100 m³/h; thấp nhất là 63 kW (8SP95-14: 157 m; 8SP120-10: 143 m).
+
+## 23/12/2026 15:28 — anh báo hãng nhận làm bơm đặt đúng yêu cầu, trục AISI 316 (QĐ 216)
+- 8SP95-12 bản đặt hàng (mk_dat_hang.py → 8SP95-12_dat_hang.xlsx → build.py): ghi "MADE-TO-ORDER VERSION". Bản tiêu chuẩn 135 m chuyển vào ban_tieu_chuan/.
+- 0 m³/h – 246 m: báo giá — ĐẠT. 100 – 140 m: lời anh (hãng xác nhận với anh) — ĐẠT theo lời anh, chưa có giấy hãng. 110 – 111 m: số bản tiêu chuẩn — CHƯA THỂ XÁC MINH cho bản đặt.
+- Đường giữa 3 điểm là SUY RA theo 4.16 (H = 246 − 0,8842·Q − 37,734·(Q/110)^8,0159); mốc giữa không đưa vào bảng (4.19). 55 kW, 1971 mm, 12 tầng theo bản tiêu chuẩn, chờ hãng.
+- Trục 3 bản giữ AISI 316ss — ĐẠT; báo giá còn ghi EN 1.4057, cần sửa.

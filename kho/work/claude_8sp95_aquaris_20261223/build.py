@@ -18,6 +18,7 @@ LOGO = R + '/KHO_ANH/Bom_gieng_SP/3b731ec5678c.jpeg'; ANH = R + '/KHO_ANH/Bom_gi
 wb = openpyxl.load_workbook(XL, data_only=True); it = lambda s: list(wb[s].iter_rows(min_row=2, values_only=True))
 MD = {r[2]: r for r in it('MODEL')}; DLV = {r[0]: r for r in it('DIEM_LAM_VIEC')}; QH = {}
 for r in it('QH'): QH.setdefault(r[1], []).append((r[2], r[3]))
+DAT = {r[1] for r in it('THONG_TIN') if r[0] == 'dat_hang'}      # bản đặt hàng: chỉ 3 điểm có nguồn, ghi rõ made-to-order (QĐ 216)
 g34 = pymupdf.open(DUYET)[33]
 def dai(m):                                          # cột Length mm, dòng của mã ở bảng tr.34
     y = [s for s in spans(g34) if s['text'].strip() == m and s['bbox'][0] < 60 and s['bbox'][1] > 600][0]['bbox'][1]
@@ -34,7 +35,7 @@ KH = lambda a, b: khoi_chu(DUYET, 32, a, b)
 def dau(doc, m, n):
     p = doc.new_page(width=W, height=H_); t = Trang(p, PH)
     for i, c in enumerate(IT): p.draw_rect(pymupdf.Rect(W * i / 3, 0, W * (i + 1) / 3, 5), color=None, fill=c)
-    t.txt(L, 58, m, 30, True, TXT); t.txt(L + 1, 75, 'STAINLESS STEEL SUBMERSIBLE BOREHOLE PUMP', 9, True, GREEN)
+    t.txt(L, 58, m, 30, True, TXT); t.txt(L + 1, 75, 'STAINLESS STEEL SUBMERSIBLE BOREHOLE PUMP' + (f'  –  MADE-TO-ORDER VERSION' if m in DAT else ''), 9, True, GREEN)
     p.insert_image(pymupdf.Rect(RR - 113, 26, RR, 26 + 113 * 169 / 493), filename=LOGO)
     p.draw_line((L, 86), (RR, 86), color=GREEN, width=1)
     p.draw_line((L, 808), (RR, 808), color=GRID, width=0.7)
@@ -55,7 +56,9 @@ for m in QH:
     kw, hp = MD[m][3], MD[m][4]; _, qd, hd, _, hb, _ = DLV[m]; tang = int(m.split('-')[1])
     f = lambda c, q: HM - c[0] * q - c[1] * (q / QM) ** c[2]
     ws = np.array([1, 1, 1, 1, 1, 60, 60.])
-    c = least_squares(lambda c: (f(c, Q) - Hh) * ws, [.8, 30, 6], bounds=([0, 0, 2], [9, 999, 14])).x
+    if m in DAT:                                     # số mũ giữ như đường tiêu chuẩn của mã, a và b giải qua đúng 2 điểm còn lại
+        n = 8.0159; c = np.append(np.linalg.solve([[q, (q / QM) ** n] for q in Q[1:]], HM - Hh[1:]), n)
+    else: c = least_squares(lambda c: (f(c, Q) - Hh) * ws, [.8, 30, 6], bounds=([0, 0, 2], [9, 999, 14])).x
     lech = (f(c, Q) - Hh) / Hh * 100; assert max(abs(lech)) <= 1.5 and abs(f(c, 100) - hb) < 0.05 and abs(f(c, QM) - Hh[-1]) < 0.05, lech
     doc = pymupdf.open()
     # ---------------------------------------------------------------- trang 1
@@ -107,6 +110,7 @@ for m in QH:
     s = f'Duty point: {qd:g} m³/h – {hd:g} m'; sw = t.F['LB'].text_length(s, 9); r = pymupdf.Rect(pt.x - sw - 22, pt.y + 16, pt.x - 10, pt.y + 32)
     p.draw_rect(r, color=DO, fill=(1, 1, 1), width=0.7); t.txt(r.x0 + 6, r.y1 - 4.8, s, 9, True, DO)
     y = by1 + 42; s = 'Curve at 50 Hz, n ≈ 2850 /min, clean water at 20 °C, kinematic viscosity 1 mm²/s. Curve tolerance according to ISO 9906. Typical values, not guaranteed.'
+    if m in DAT: s = f'Made-to-order version designed for {qd:g} m³/h at {hd:g} m; curve drawn through the design points 0, {qd:g} and {QM} m³/h. ' + s
     for l in t.wrap(s, 9, RR - L): t.txt(L, y, l, 9, False, MUTE); y += 11.5
     y += 11; y0 = y; t.txt(L, y, 'PERFORMANCE DATA', 10.5, True, GREEN); t.txt(L + 269, y, 'DUTY POINT', 10.5, True, GREEN); y += 8
     p.draw_rect(pymupdf.Rect(L, y, L + 254, y + 17), color=None, fill=GREEN)
