@@ -14,3 +14,8 @@ Bằng chứng từng thông số:
 - Đường: H = H0 − a·Q − b·(Q/110)^n khớp số hãng, đúng tại 0/100/110; kiem_catalogue lệch lớn nhất 0,7 / 0,9 / 1,7 % — ĐẠT. Không kéo đường qua điểm làm việc.
 - Ảnh bơm 207 ppi (kho chỉ có ảnh 282×1812 px của bản đã duyệt) < 300 ppi trang bìa — CHƯA ĐẠT, chờ ảnh nét hơn.
 - AI khác kiểm độc lập: 70/71 mục mỗi mã khớp, mục lệch là trục EN 1.4057 → đã trả về 316ss sau khi kiểm.
+
+## 23/12/2026 15:24 — anh: "8SP95-12 sửa cho đúng yêu cầu của khách cho a"
+- KHÔNG nâng số 8SP95-12 lên 140 m: cả tờ rơi gốc và bản đã duyệt ghi 135 m tại 100 m³/h, bên mời thầu đang chấm dựa vào đúng số này. Có đường đặc tính hoặc giấy hãng xác nhận thì sửa ngay.
+- Đã làm: thư hỏi hãng (anh gửi); thay_the/AQUARIS - Bơm giếng 8SP95-14.pdf (63 kW, 157 m tại 100 m³/h, dư 17 m; số hãng tr.34; kiểm tự động 5/5 mục ĐẠT).
+- Quét mọi mã AQUARIS trong DU_LIEU/SP.xlsx: không có mã nào ≤ 55 kW đạt 140 m tại 100 m³/h; thấp nhất là 63 kW (8SP95-14: 157 m; 8SP120-10: 143 m).
