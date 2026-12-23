@@ -1,5 +1,5 @@
 {
-  "sealed_utc": "2026-12-21T07:52:03.900707+00:00",
+  "sealed_utc": "2026-12-23T08:22:20.407453+00:00",
   "files": [
     {
       "relative_path": "README.md",
@@ -268,8 +268,8 @@
     },
     {
       "relative_path": "rules/QUY_TAC_HIEN_HANH.md",
-      "sha256": "46856ab4e0023f4b6415450f89dd92be178a8487265c5ea8190b123c66a29735",
-      "bytes": 24699
+      "sha256": "c077e12fe10996c2fcae7e496215f798643c8ccc3fce47aa6314d5a67e29e58a",
+      "bytes": 24933
     },
     {
       "relative_path": "rules/HO_SO_HANG.md",

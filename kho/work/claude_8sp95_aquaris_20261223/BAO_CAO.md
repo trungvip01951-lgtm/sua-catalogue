@@ -1,0 +1,16 @@
+# AQUARIS 8SP95-5, 8SP95-12, 8SP95-16 — 3 catalogue riêng, mỗi mã 1 PDF 2 trang A4 (23/12/2026, QĐ 215)
+Báo giá A Nam 23/12/2026; điểm làm việc từ bản giải trình tr.1–2 (số trang in 11–12). KHÔNG phải đơn Thu Liên. Mã: mk_xlsx.py, build.py. DU_LIEU không đổi. Chưa vào CATALOGUE DA DUYET.
+| Mã | Qmax / Hmax / kW (báo giá = hãng tr.34) | Điểm làm việc | Bơm cho tại 100 m³/h | Kết quả |
+|---|---|---|---|---|
+| 8SP95-5 | 110 / 102 / 22 | 100 – 50 (A.1) | 56 m | ĐẠT, dư 6 m |
+| 8SP95-12 | 110 / 246 / 55 | 100 – 140 (A.2) | 135 m | CHƯA ĐẠT, thiếu 5 m (3,6 %); đạt 140 m tại khoảng 97,3 m³/h |
+| 8SP95-16 | 110 / 326 / 75 | 100 – 175 (A.3) | 179 m | ĐẠT, dư 4 m |
+
+Bằng chứng từng thông số:
+- 21/21 ô Q–H, kW, HP, chiều dài, họng 5 in, n ≈ 2850, Ø175, nhiệt độ, cát: khớp bản đã duyệt AQUARIS - Bơm giếng SP tr.2, 33, 34 và tờ rơi gốc tr.25–26 — ĐẠT.
+- 3~ 380 V 50 Hz: báo giá + giải trình (hãng không ghi điện áp ở trang 8SP95) — ĐẠT theo báo giá; khác chuỗi chuẩn 380–415 V của kho nên kiem_catalogue mục 2 báo ✗.
+- Trục bơm: hãng ghi AISI 316ss (tờ rơi: AISI 316 / 304ss), báo giá ghi EN 1.4057 (trùng câu chữ E-HSMT) — giữ 316ss, CHƯA THỂ XÁC MINH, chờ anh (đổi ở biến TRUC trong build.py).
+- Hiệu suất ≥ 72 %, chạy biến tần, xuất xứ/nhập nguyên bộ, áo làm mát: giải trình đòi, hồ sơ hãng không có → không ghi, CHƯA ĐẠT, chờ giấy hãng.
+- Đường: H = H0 − a·Q − b·(Q/110)^n khớp số hãng, đúng tại 0/100/110; kiem_catalogue lệch lớn nhất 0,7 / 0,9 / 1,7 % — ĐẠT. Không kéo đường qua điểm làm việc.
+- Ảnh bơm 207 ppi (kho chỉ có ảnh 282×1812 px của bản đã duyệt) < 300 ppi trang bìa — CHƯA ĐẠT, chờ ảnh nét hơn.
+- AI khác kiểm độc lập: 70/71 mục mỗi mã khớp, mục lệch là trục EN 1.4057 → đã trả về 316ss sau khi kiểm.
