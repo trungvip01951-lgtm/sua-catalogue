@@ -25,3 +25,16 @@ Bằng chứng từng thông số:
 - 0 m³/h – 246 m: báo giá — ĐẠT. 100 – 140 m: lời anh (hãng xác nhận với anh) — ĐẠT theo lời anh, chưa có giấy hãng. 110 – 111 m: số bản tiêu chuẩn — CHƯA THỂ XÁC MINH cho bản đặt.
 - Đường giữa 3 điểm là SUY RA theo 4.16 (H = 246 − 0,8842·Q − 37,734·(Q/110)^8,0159); mốc giữa không đưa vào bảng (4.19). 55 kW, 1971 mm, 12 tầng theo bản tiêu chuẩn, chờ hãng.
 - Trục 3 bản giữ AISI 316ss — ĐẠT; báo giá còn ghi EN 1.4057, cần sửa.
+
+## 23/12/2026 15:32 — anh trả lời 7 câu (QĐ 217): cả 3 bản là bản sản xuất theo đặt hàng
+Khác bản tiêu chuẩn của hãng (để chốt đơn với hãng):
+| Mục | Tiêu chuẩn | Catalogue này | Nguồn |
+|---|---|---|---|
+| Trục bơm, 3 mã | AISI 316ss | EN 1.4057 | báo giá + lời anh |
+| 8SP95-12 tại 100 m³/h | 135 m | 140 m | lời anh, giải trình |
+| 8SP95-12 tại 60/80/90/95 | 187/165/151/144 | 193/172/159/150 | SUY RA từ đường qua 3 điểm — NGOẠI LỆ DO ANH CHỌN |
+| Hiệu suất tại 100 m³/h, 3 mã | không ghi | 76 % | lời anh |
+| Biến tần, xuất xứ Italy nhập nguyên bộ, CO/CQ | không ghi | có | lời anh |
+- Tính kiểm 76 %: công suất trục 20,1 / 50,2 / 64,2 kW so với động cơ 22 / 55 / 75 kW — hợp lý.
+- Áo làm mát: không ghi theo lời anh; giải trình ghi "Bao gồm áo làm mát" cả 3 bơm.
+- kiem_catalogue mục 1, 4, 5, 7, 8 ĐẠT cả 3; đọc lại chữ trong PDF 25/25 mục mỗi mã. 111 m tại 110 m³/h, 1971 mm của 8SP95-12: số tiêu chuẩn, CHƯA THỂ XÁC MINH cho bản đặt.
