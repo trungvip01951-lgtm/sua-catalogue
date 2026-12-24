@@ -15,3 +15,4 @@ Tệp: AQUARIS - Bơm định lượng JBB12-10 1.pdf — sha256 8d6d7cf5542e. M
 - Khuôn, ảnh, chữ chung: như TM05050G (trang JBB tr.4 bản chính; ảnh máy KHO_ANH/Bom_dinh_luong_JLM-JBB/99a72bebe53c.jpeg 301 ppi; định nghĩa + 2 đặc điểm chung + 3 cấu hình đầu bơm "ON REQUEST" từ tr.2). Ô số liệu 3 ô một hàng (bỏ ô điện áp). Các khối dưới dời lên 15 pt để không có vùng trống > 10%.
 - Không ghi SPM, màng, vật liệu chi tiết, cỡ nối ("Connection on request").
 - Kiểm: kiem_catalogue --khong-qh ĐẠT 5 · CHƯA ĐẠT 0 · CHƯA THỂ XÁC MINH 1 (mục điện: công cụ không đọc bảng 1 dòng; kiểm bằng mắt: 250 W, ô điện áp để trống có chủ ý) · BỎ QUA 4. Đã xem ảnh trang. 1 trang → tự kiểm đủ (QUY_TAC 8.6).
+- 24/12/2026 anh: "Cái này k phải của thu liên đâu nhé em" → KHÔNG thuộc khách Thu Liên, không lưu vào deliverables Thu Liên. Còn chờ anh: điện áp / số pha.

@@ -73,5 +73,5 @@ Tệp nằm trong work/<thư mục>/; mỗi thư mục có BAO_CAO.md ghi số n
 
 13. Thu Liên (QĐ 211): anh chưa gửi tệp tổng hợp các catalogue đã gửi Thu Liên trước 19/12 (tin 19/12 chưa kèm tệp); thư mục 'lê giang' trên máy trung chưa vào Remote Control — anh chạy 'claude remote-control' trong thư mục đó rồi nhắn 'xong'.
 
-14. AQUARIS JBB12/10 (work/claude_jbb12_aquaris_20261223/): anh cho điện áp — 1~ 220–240 V hay 3~ 380–415 V — để điền ô Power supply đang trống; và có phải bản cho khách Thu Liên không.
+14. AQUARIS JBB12/10 (work/claude_jbb12_aquaris_20261223/): anh cho điện áp — 1~ 220–240 V hay 3~ 380–415 V — để điền ô Power supply đang trống. (Anh trả lời 24/12/2026: "Cái này k phải của thu liên đâu nhé em" → không lưu vào thư mục Thu Liên.)
 
