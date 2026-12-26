@@ -16,3 +16,4 @@ Tệp: AQUARIS - Bơm định lượng JBB12-10 1.pdf — sha256 8d6d7cf5542e. M
 - Không ghi SPM, màng, vật liệu chi tiết, cỡ nối ("Connection on request").
 - Kiểm: kiem_catalogue --khong-qh ĐẠT 5 · CHƯA ĐẠT 0 · CHƯA THỂ XÁC MINH 1 (mục điện: công cụ không đọc bảng 1 dòng; kiểm bằng mắt: 250 W, ô điện áp để trống có chủ ý) · BỎ QUA 4. Đã xem ảnh trang. 1 trang → tự kiểm đủ (QUY_TAC 8.6).
 - 24/12/2026 anh: "Cái này k phải của thu liên đâu nhé em" → KHÔNG thuộc khách Thu Liên, không lưu vào deliverables Thu Liên. Còn chờ anh: điện áp / số pha.
+- 26/12/2026 anh: "coi như song việc" → ĐÓNG VIỆC, giữ nguyên bản 1, ô điện áp để trống.
